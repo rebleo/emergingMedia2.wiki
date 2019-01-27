@@ -17,8 +17,14 @@
 * [Lynda - HTML Essential Training](https://www.lynda.com/Web-Development-tutorials/HTML-Essential-Training/170427-2.html)
 
 ###### Assignment:
-* Watch: [Ways of Seeing](https://www.youtube.com/watch?v=0pDE4VX_9Kk) - John Berger, 1972
-* Read: [Understanding a Photograph](http://oldobjectsnewideas.com/_reading/_bergerUnderstandingPhotograph.pdf) - John Berger, 1974
-* Read: [The Society of the Spectacle](https://www.marxists.org/reference/archive/debord/society.htm)- Guy Debord, 1967. Chapter 1. Separation Perfected (No. 1 - 34) + Chapter 2. The Commodity as Spectacle (No. 35 - 53)
+* Reading:
+  * Watch: [Ways of Seeing](https://www.youtube.com/watch?v=0pDE4VX_9Kk) - John Berger, 1972
+  * Read: [Understanding a Photograph](http://oldobjectsnewideas.com/_reading/_bergerUnderstandingPhotograph.pdf) - John Berger, 1974
+  * Read: [The Society of the Spectacle](https://www.marxists.org/reference/archive/debord/society.htm)- Guy Debord, 1967. Chapter 1. Separation Perfected (No. 1 - 34) + Chapter 2. The Commodity as Spectacle (No. 35 - 53)
+* Technical:
+  * Sign up for Wordpress + create a CMS website. Please post a link to the main page of your site on the [home page of the wiki](https://github.com/rebleo/emergingMedia2/wiki).
+  * Access your F+M server. Create an index.html file with basic HTML to function as the main page of your Hunter website. Please post a link to the public URL of your site on the [home page of the wiki](https://github.com/rebleo/emergingMedia2/wiki).
+* Writing:
+  * On your blog - please reflect on the Berger + Debord texts. Meditate on your different experiences reading the written words vs. watching/listening to the video. Please keep in mind the dates these texts were composed.
 
 ###### Student Work:
