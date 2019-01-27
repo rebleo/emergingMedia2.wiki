@@ -2,9 +2,9 @@
 ###### In Class:
 * Intro to Course, Class Participants & Instructor   
 * What is the WWW?
-* GitHub, Markdown + the Class Wiki
 * Intro to HTML: Working with Text Editors
-* Demo: WebDev Workflow: Directory (File Path) Organization, Text Editor, Running a Local HTTP server + the Browser
+* WebDev Workflow: Directory (File Path) Organization, Text Editor, Running a Local HTTP server + the Browser
+* GitHub, Markdown + the Class Wiki
 
 ***
 ##### Resources:
