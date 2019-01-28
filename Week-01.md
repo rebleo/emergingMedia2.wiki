@@ -1,10 +1,9 @@
 ##### Monday January 28
 ###### In Class:
 * Intro to Course, Class Participants & Instructor   
-* What is the WWW?
 * Intro to: Net, Web + Computational Art
 * Exercise: Intro to HTML - Working in the Browser
-* Demo: WebDev Workflow: Directory (File Path) Organization, Text Editor, Running a Local HTTP server + the Browser
+* Demo: WebDev Workflow: Directory (File Path) Organization, Text Editor, Running a Local HTTP server
 * GitHub, Markdown + the Class Wiki
 
 ***
