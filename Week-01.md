@@ -26,6 +26,7 @@
   * Sign up for Wordpress + create a CMS website. Please post a link to the main page of your site on the [home page of the wiki](https://github.com/rebleo/emergingMedia2/wiki).
   * Access your F+M server. Create an index.html file with basic HTML to function as the main page of your Hunter website. Please post a link to the public URL of your site on the [home page of the wiki](https://github.com/rebleo/emergingMedia2/wiki).
 * Writing:
-  * On your blog - please reflect on the Berger + Debord texts. Meditate on your experiences reading the written words vs. watching/listening to the video. Please keep in mind the dates these texts were composed. Post a link to your blog entry below before 6pm on Sunday February 3.
+  * On your blog - please reflect on the Berger + Debord texts. Meditate on your experiences reading the written words vs. watching/listening to the video. Please keep in mind the dates these texts were composed. Post a link to your blog entry [by yr name in the section below](https://github.com/rebleo/emergingMedia2/wiki/Week-01#student-work) before 6pm on Sunday February 3.
 
 ###### Student Work:
+* [Rebecca]()
