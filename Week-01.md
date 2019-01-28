@@ -2,7 +2,7 @@
 ###### In Class:
 * Intro to Course, Class Participants & Instructor   
 * Intro to: Net, Web + Computational Art
-* Exercise: Intro to HTML - Working in the Browser
+* Exercise: Intro to HTML - Browser as Creative Tool
 * Demo: WebDev Workflow: Directory (File Path) Organization, Text Editor, Running a Local HTTP server
 * GitHub, Markdown + the Class Wiki
 
