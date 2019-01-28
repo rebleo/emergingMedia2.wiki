@@ -23,7 +23,7 @@
   * Read: [Understanding a Photograph](http://oldobjectsnewideas.com/_reading/_bergerUnderstandingPhotograph.pdf) - John Berger, 1974
   * Read: [The Society of the Spectacle](https://www.marxists.org/reference/archive/debord/society.htm)- Guy Debord, 1967. Chapter 1. Separation Perfected (No. 1 - 34) + Chapter 2. The Commodity as Spectacle (No. 35 - 53)
 * Technical:
-  * Sign up for Wordpress + create a CMS website. Please post a link to the main page of your site on the [home page of the wiki](https://github.com/rebleo/emergingMedia2/wiki).
+  * Sign up for [Wordpress](https://wordpress.com/pricing/?utm_source=bing&utm_campaign=Bing_WPcom_Search_Brand_Desktop_US_en&utm_medium=cpc&keyword=wordpress%20plans&creative=77103330611952&campaignid=282011443&adgroupid=1233652133110440&matchtype=e&device=c&network=s&targetid=kwd-77103327877423:loc-190&locationid=58746&msclkid=b83d091835cf1c6528f35555f30ffd6c) + create a CMS website. Please post a link to the main page of your site on the [home page of the wiki](https://github.com/rebleo/emergingMedia2/wiki).
   * Access your F+M server. Create an index.html file with basic HTML to function as the main page of your Hunter website. Please post a link to the public URL of your site on the [home page of the wiki](https://github.com/rebleo/emergingMedia2/wiki).
 * Writing:
   * On your blog - please reflect on the Berger + Debord texts. Meditate on your experiences reading the written words vs. watching/listening to the video. Please keep in mind the dates these texts were composed. Post a link to your blog entry [by yr name in the section below](https://github.com/rebleo/emergingMedia2/wiki/Week-01#student-work) before 6pm on Sunday February 3.
