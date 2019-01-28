@@ -9,7 +9,7 @@ Welcome to the emergingMedia2 wiki!
 * Amanda
 * Sarah
 * Edward
-* Scarlett
+* Scarlett - [here's a link to my blog](mygreatwordpress.com)
 * Jordan Blake
 * Amanda
 * Alina
