@@ -6,7 +6,7 @@ Welcome to the emergingMedia2 wiki!
 * Sara
 * Gearoid
 * Katherine
-* Amanda
+* Amanda M.
 * Sarah
 * Edward
 * Scarlett - [here's a link to my blog](mygreatwordpress.com)
