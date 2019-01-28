@@ -35,4 +35,4 @@
   * On your blog - please reflect on the Berger + Debord texts. Meditate on your experiences reading the written words vs. watching/listening to the video. Please keep in mind the dates these texts were composed. Post a link to your blog entry [by yr name in the section below](https://github.com/rebleo/emergingMedia2/wiki/Week-01#student-work) before 6pm on Sunday February 3.
 
 ###### Student Work:
-* [Rebecca]()
+* [Rebecca](http://www.google.com)
