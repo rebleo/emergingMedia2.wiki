@@ -10,7 +10,7 @@ Welcome to the emergingMedia2 wiki!
 * Sarah
 * Edward
 * Scarlett - [here's a link to my blog](mygreatwordpress.com)
-* Jordan Blake
+* Jordan
 * Amanda
 * Alina
 * Dongni
