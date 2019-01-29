@@ -13,4 +13,4 @@ Welcome to the emergingMedia2 wiki!
 * Jordan
 * Amanda
 * Alina
-* Dongni
+* Dongni - [Blog](https://dongniyang.home.blog)
