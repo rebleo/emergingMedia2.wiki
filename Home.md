@@ -4,7 +4,7 @@ Welcome to the emergingMedia2 wiki!
 * Rebecca - [Blog](https://github.com/rebleo/emergingMedia2) + [F+M Site](https://fm.hunter.cuny.edu/~leopoldr/)
 * Ji Hye
 * Sara
-* G-man
+* G-man -[using old blog for now] (https://screamachine.blogspot.com/)
 * Katherine
 * Amanda M.
 * Sarah
