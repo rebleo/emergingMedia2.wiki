@@ -5,7 +5,7 @@ Welcome to the emergingMedia2 wiki!
 * Ji Hye
 * Sara
 * G-man - [using old blog for now](https://screamachine.blogspot.com/)
-* Katherine
+* Katie - [Blog] (https://docudreams.blog/)
 * Amanda M.
 * Sarah
 * Edward
