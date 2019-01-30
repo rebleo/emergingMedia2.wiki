@@ -2,7 +2,7 @@ Welcome to the emergingMedia2 wiki!
 
 #### Class Blogs + Sites
 * Rebecca - [Blog](https://github.com/rebleo/emergingMedia2) + [F+M Site](https://fm.hunter.cuny.edu/~leopoldr/)
-* Ji Hye - [Blog](http://em2.ahnjihye.com)
+* Jihye - [Blog](http://em2.ahnjihye.com) + [F+M Site](http://fmundergrad.hunter.cuny.edu/~ahnj/)
 * Sara
 * G-man - [using old blog for now](https://screamachine.blogspot.com/)
 * Katie - [Blog] (https://docudreams.blog/)
