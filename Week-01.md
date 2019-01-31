@@ -5,7 +5,7 @@
 * Exercise: Intro to HTML - Browser as Creative Tool
 * Demo: WebDev Workflow: Directory (File Path) Organization, Text Editor, Running a Local HTTP server
 * GitHub, Markdown + the Class Wiki
-
+* [Class 1 - Notes]()
 ***
 ##### Resources:
 * [YR F+M Website](https://fm.hunter.cuny.edu/resources/support/accessing-your-graduate-home-directory/)
