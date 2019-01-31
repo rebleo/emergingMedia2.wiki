@@ -11,6 +11,6 @@ Welcome to the emergingMedia2 wiki!
 * Edward
 * Scarlett - [here's a link to my blog](mygreatwordpress.com)
 * Jordan
-* Amanda H - 
+* Amanda H - [Blog](https://henneberrya.wordpress.com/)
 * Alina
 * Dongni - [Blog](https://dongniyang.home.blog)
