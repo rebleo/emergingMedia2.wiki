@@ -5,7 +5,7 @@ Welcome to the emergingMedia2 wiki!
 * Jihye - [Blog](http://em2.ahnjihye.com) + [F+M Site](http://fmundergrad.hunter.cuny.edu/~ahnj/)
 * Sara
 * G-man - [using old blog for now](https://screamachine.blogspot.com/)
-* Katie - [Blog] (https://docudreams.blog/)
+* Katie - [Blog](https://docudreams.blog/)
 * Amanda M.
 * Sarah
 * Edward
