@@ -37,3 +37,4 @@
 ###### Student Work:
 * [Rebecca](http://www.google.com)
 * [Scarlett]()
+* [Katie](https://docudreams.blog/2019/02/01/week-1-assignment/)
