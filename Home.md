@@ -10,7 +10,7 @@ Welcome to the emergingMedia2 wiki!
 * Johnsy - [Blog](https://sejohnsy.blog/)
 * Edward
 * Scarlett - [here's a link to my blog](mygreatwordpress.com)
-* Jordan [Blog](https://ihavetotellyouthis.wordpress.com)
+* Jordan - [Blog](https://ihavetotellyouthis.wordpress.com)
 * Amanda H - [Blog](https://henneberrya.wordpress.com/) + [F+M Site](http://ima.hunter.cuny.edu/~henneberrya/)
 * Alina - [Blog](https://media196.com/) + [F&M Site](http://ima.hunter.cuny.edu/~mogollona/)
 * Dongni - [Blog](https://dongniyang.home.blog)
