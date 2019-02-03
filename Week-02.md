@@ -19,9 +19,10 @@
   * [Navigating File Paths w/ Unix](https://swcarpentry.github.io/shell-novice/02-filedir/)
 
 ###### Assignment:
-* Reading:
+* Reading: (This week is reading heavy as we get used to our new tools)
   * [As We May Think](https://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/) - Vannevar Bush, 1945
   * [Modernist Painting](https://voices.uchicago.edu/wittgenstein/files/2007/10/Greenbergmodpaint.pdf) - Clement Greenberg, 1960 
   * [Long Live the Web](http://jblomo.github.io/webarch253/slides/Long_Live_the_Web.pdf) - Tim Berners Lee, 2010 
+* On your blog - please reflect on the Bush, Greenberg + Berners Lee texts. Post a link to your blog entry [by yr name in the section below](https://github.com/rebleo/emergingMedia2/wiki/Week-02#student-work) before 6pm on Sunday February 3.
 
 ###### Student Work:
