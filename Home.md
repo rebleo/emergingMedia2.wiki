@@ -6,7 +6,7 @@ Welcome to the emergingMedia2 wiki!
 * Sara
 * G-man - [blog](https://gmanlive.wordpress.com/) + [F+M Site](http://ima.hunter.cuny.edu/~dolang/)
 * Katie - [Blog](https://docudreams.blog/)
-* Amanda M.
+* Amanda M. - [Blog](https://www.amandacmadden.com/amandas-blog/)
 * Johnsy - [Blog](https://sejohnsy.blog/)
 * Edward
 * Scarlett - [here's a link to my blog](mygreatwordpress.com)
