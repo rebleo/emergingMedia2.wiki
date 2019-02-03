@@ -24,5 +24,6 @@
   * [Modernist Painting](https://voices.uchicago.edu/wittgenstein/files/2007/10/Greenbergmodpaint.pdf) - Clement Greenberg, 1960 
   * [Long Live the Web](http://jblomo.github.io/webarch253/slides/Long_Live_the_Web.pdf) - Tim Berners Lee, 2010 
 * On your blog - please reflect on the Bush, Greenberg + Berners Lee texts. Post a link to your blog entry [by yr name in the section below](https://github.com/rebleo/emergingMedia2/wiki/Week-02#student-work) before 6pm on Sunday February 3.
+* Using the web dev work flow, create a basic webpage. Using media elements + HTML (and any other web technologies you might already know) please create an interactive self portrait. Try to create a work that does not include your photographic likeness. Take a screenshot of your web page, post to your blog + include a link to the image below. 
 
 ###### Student Work:
