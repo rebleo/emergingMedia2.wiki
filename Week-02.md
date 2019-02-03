@@ -7,6 +7,9 @@
 ##### Resources:
 * [MDN Intro to HTML](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML)
 * [MDN Media Elements in HTL](https://developer.mozilla.org/en-US/docs/Web/HTML/Supported_media_formats)
+* [What is a URL?](https://developer.mozilla.org/en-US/docs/Learn/Common_questions/What_is_a_URL)
+* [div: Content Division Element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/div)
+* [HTML 5 Cheat Sheet](https://websitesetup.org/html5-cheat-sheet/)
 * Viewing: [HTML Essential Training](https://www.lynda.com/Web-Development-tutorials/HTML-Essential-Training/170427-2.html)
   1. Introducing HTML
   2. Basic Page Structure
