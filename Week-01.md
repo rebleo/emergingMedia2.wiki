@@ -41,3 +41,4 @@
 * [Jordan](https://ihavetotellyouthis.wordpress.com/2019/02/02/contemplation-and-mystery-the-allure-of-whats-inside-the-frame-em2-week-1/)
 * [Alina](https://media196.com)
 * [G-man](https://gmanlive.wordpress.com/2019/02/03/berger-debord/)
+* [Johnsy](https://sejohnsy.blog/2019/02/03/week-1-berger-and-debord/)
