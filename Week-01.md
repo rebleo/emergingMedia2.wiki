@@ -42,3 +42,4 @@
 * [Alina](https://media196.com)
 * [G-man](https://gmanlive.wordpress.com/2019/02/03/berger-debord/)
 * [Johnsy](https://sejohnsy.blog/2019/02/03/week-1-berger-and-debord/)
+* [Dongni](https://dongniyang.home.blog/2019/02/03/week-1/)
