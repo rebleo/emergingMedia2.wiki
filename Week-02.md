@@ -14,6 +14,9 @@
   1. Introducing HTML
   2. Basic Page Structure
   3. Formatting Page Content
+* File / URL Paths
+  * [Absolute vs. Relative File Paths](https://www.coffeecup.com/help/articles/absolute-vs-relative-pathslinks/)
+  * [Navigating File Paths w/ Unix](https://swcarpentry.github.io/shell-novice/02-filedir/)
 
 ###### Assignment:
 * Reading:
