@@ -13,4 +13,4 @@ Welcome to the emergingMedia2 wiki!
 * Jordan - [Blog](https://ihavetotellyouthis.wordpress.com)
 * Amanda H - [Blog](https://henneberrya.wordpress.com/) + [F+M Site](http://ima.hunter.cuny.edu/~henneberrya/)
 * Alina - [Blog](https://media196.com/) + [F&M Site](http://ima.hunter.cuny.edu/~mogollona/)
-* Dongni - [Blog](https://dongniyang.home.blog)
+* Dongni - [Blog](https://dongniyang.home.blog) +[F&M Site](http://ima.hunter.cuny.edu/~yangd/)
