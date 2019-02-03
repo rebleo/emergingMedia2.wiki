@@ -1,5 +1,7 @@
 ##### Monday February 11
 ###### In Class:
+* Discuss Bush + Berners Lee Reading
+* Intro to CSS
 
 
 ***
