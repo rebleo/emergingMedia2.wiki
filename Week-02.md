@@ -1,6 +1,7 @@
 ##### Monday February 4
-###### In Class:
-
+* Discuss Berger + Debord Readings
+* 
+* Intro to HTML
 
 ***
 ##### Resources:
