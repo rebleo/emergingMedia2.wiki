@@ -7,7 +7,7 @@ Welcome to the emergingMedia2 wiki!
 * G-man - [blog](https://gmanlive.wordpress.com/) + [F+M Site](http://ima.hunter.cuny.edu/~dolang/)
 * Katie - [Blog](https://docudreams.blog/) + [F+M Site](http://ima.hunter.cuny.edu/~doylek/)
 * Amanda M. - [Blog](https://www.amandacmadden.com/amandas-blog/) + [F+M Site](http://ima.hunter.cuny.edu/~maddena/)
-* Johnsy - [Blog](https://sejohnsy.blog/) + [F+M Site] (http://ima.hunter.cuny.edu/~johnsrudes/)
+* Johnsy - [Blog](https://sejohnsy.blog/) + [F+M Site](http://ima.hunter.cuny.edu/~johnsrudes/)
 * Edward
 * Scarlett - [Blog](https://wordpress.com/block-editor/post/scarlettlingwood.home.blog/10) 
 * Jordan - [Blog](https://ihavetotellyouthis.wordpress.com)
