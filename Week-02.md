@@ -1,8 +1,9 @@
 ##### Monday February 4
 * Discuss Berger + Debord Readings
 * Web as Self Portrait
-* Intro to HTML
-* Code Studio
+* Web Dev Workflow
+* <HTML>
+* Code Studio - HTML
 
 ***
 ##### Resources:
