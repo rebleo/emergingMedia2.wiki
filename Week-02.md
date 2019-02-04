@@ -4,6 +4,7 @@
 * Web Dev Workflow
 * HTML
 * Code Studio - HTML
+* [Class Notes](https://github.com/rebleo/emergingMedia2/blob/master/week02/week02.pdf)
 
 ***
 ##### Resources:
