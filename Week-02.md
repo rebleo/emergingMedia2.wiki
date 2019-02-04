@@ -11,6 +11,11 @@
 * [MDN Media Elements in HTL](https://developer.mozilla.org/en-US/docs/Web/HTML/Supported_media_formats)
 * [What is a URL?](https://developer.mozilla.org/en-US/docs/Learn/Common_questions/What_is_a_URL)
 * [div: Content Division Element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/div)
+* [MDN article tag](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/article)
+* [MDN section tag ](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/section)
+* [MDN header tag](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/header)
+* [MDN footer tag](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/footer)
+* [MDN navigation tag](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/nav)
 * HTML Inputs:
   * [Form Tag](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/form)
   * [Text Input](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input)
