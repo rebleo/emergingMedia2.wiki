@@ -2,7 +2,7 @@
 * Discuss Berger + Debord Readings
 * Web as Self Portrait
 * Web Dev Workflow
-* <HTML>
+* HTML
 * Code Studio - HTML
 
 ***
