@@ -44,3 +44,4 @@
 * Using the web dev work flow (text editor, local http server + Chrome), create a basic webpage that is an interactive self-portrait. Using media elements and HTML (and any other web technologies you might already know). Try to create a work that does not include your photographic likeness. Take a screenshot of your web page, post to your blog + include a link to the image below. 
 
 ###### Student Work:
+[Alina] (https://media196.com/2019/02/08/week-2/) 
