@@ -45,4 +45,5 @@
 
 ###### Student Work:
 [Alina reading](https://media196.com/2019/02/08/week-2/) [and webpage](https://media196.com/2019/02/09/week-2-coding/)
+
 [Katie - reading](https://docudreams.blog/2019/02/09/week-2-assignment/)
