@@ -59,3 +59,5 @@
 [Amanda - reading](https://www.amandacmadden.com/amandas-blog/)
 
 [Johnsy - reading](https://sejohnsy.blog/2019/02/10/week-2-bush-greenberg-berners-lee/)
+
+[Scarlett - reading](https://wordpress.com/block-editor/post/scarlettlingwood.home.blog/18/)
