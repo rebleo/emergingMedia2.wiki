@@ -55,3 +55,5 @@
 [G-man - reading](https://gmanlive.wordpress.com/2019/02/10/bush-berners-lee-greenberg/)
 
 [Jihye - reading](http://em2.ahnjihye.com/2019/02/10/week-2/) [and webpage](http://em2.ahnjihye.com/2019/02/10/week-2-web-self-portrait/)
+
+[Amanda - reading](https://www.amandacmadden.com/amandas-blog/)
