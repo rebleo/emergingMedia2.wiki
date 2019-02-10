@@ -54,4 +54,4 @@
 
 [G-man - reading](https://gmanlive.wordpress.com/2019/02/10/bush-berners-lee-greenberg/)
 
-[Jihye - reading][and webpage](http://em2.ahnjihye.com/2019/02/10/week-2-web-self-portrait/)
+[Jihye - reading](http://em2.ahnjihye.com/2019/02/10/week-2/)[and webpage](http://em2.ahnjihye.com/2019/02/10/week-2-web-self-portrait/)
