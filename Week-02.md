@@ -53,3 +53,5 @@
 [Dongni - reading](https://dongniyang.home.blog/2019/02/10/week-2-as-we-think-modernism-painting-and-long-live-the-web/)
 
 [G-man - reading](https://gmanlive.wordpress.com/2019/02/10/bush-berners-lee-greenberg/)
+
+[Jihye - reading][and webpage](http://em2.ahnjihye.com/2019/02/10/week-2-web-self-portrait/)
