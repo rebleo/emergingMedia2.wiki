@@ -49,3 +49,5 @@
 [Katie - reading](https://docudreams.blog/2019/02/09/week-2-assignment/)
 
 [Jordan - reading](https://ihavetotellyouthis.wordpress.com/2019/02/10/networked-painting-identifiers-knowledge-em2-week-2/) [and webpage](https://ihavetotellyouthis.wordpress.com/2019/02/10/web-self-portrait/)
+
+[Dongni - reading](https://dongniyang.home.blog/2019/02/10/week-2-as-we-think-modernism-painting-and-long-live-the-web/)
