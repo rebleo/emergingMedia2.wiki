@@ -48,4 +48,4 @@
 
 [Katie - reading](https://docudreams.blog/2019/02/09/week-2-assignment/)
 
-[Jordan - reading](https://ihavetotellyouthis.wordpress.com/2019/02/10/networked-painting-identifiers-knowledge-em2-week-2/)
+[Jordan - reading](https://ihavetotellyouthis.wordpress.com/2019/02/10/networked-painting-identifiers-knowledge-em2-week-2/) [and webpage](https://cargocollective.com/jordanlord/em2)
