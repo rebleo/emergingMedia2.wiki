@@ -7,6 +7,7 @@
 
 ***
 ##### Resources:
+* [Web Dev Books!!](http://oldobjectsnewideas.com/_reading/webDevBooks.zip)
 * [Lynda HTML Essential Training](https://www.lynda.com/Web-Development-tutorials/HTML-Essential-Training/170427-2.html):
   1. 4 - Structuring Content
   2. 5 - Creating Links
