@@ -22,5 +22,5 @@
 ###### Assignment:
 * Reading:
   * 
-
+* [MDN Responsive Images Documentation + Exercise](https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images)
 ###### Student Work:
