@@ -46,7 +46,7 @@
 ###### Student Work:
 [Alina reading](https://media196.com/2019/02/08/week-2/) [and webpage](https://media196.com/2019/02/09/week-2-coding/)
 
-[Katie - reading](https://docudreams.blog/2019/02/09/week-2-assignment/)
+[Katie - reading](https://docudreams.blog/2019/02/09/week-2-assignment/) + [webpage](https://docudreams.blog/2019/02/11/self-portrait/)
 
 [Jordan - reading](https://ihavetotellyouthis.wordpress.com/2019/02/10/networked-painting-identifiers-knowledge-em2-week-2/) [and webpage](https://ihavetotellyouthis.wordpress.com/2019/02/10/web-self-portrait/)
 
