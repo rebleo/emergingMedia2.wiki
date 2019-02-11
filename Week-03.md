@@ -27,6 +27,7 @@
 * Intro CSS
   * [CSS Syntax Validation](https://jigsaw.w3.org/css-validator/#validate_by_uri)
   * [MDN Intro CSS3](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS3)
+  * [MDN CSS Syntax](https://developer.mozilla.org/en-US/docs/Web/CSS/Syntax)
   * [MDNSimple Selectors](https://developer.mozilla.org/en-US/docs/Learn/CSS/Introduction_to_CSS/Simple_selectors)
   * [MDN Nesting Selectors](https://developer.mozilla.org/en-US/docs/Learn/CSS/Introduction_to_CSS/Combinators_and_multiple_selectors)
   * [MDN Attribute Selectors](https://developer.mozilla.org/en-US/docs/Learn/CSS/Introduction_to_CSS/Attribute_selectors)
