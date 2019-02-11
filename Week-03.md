@@ -3,8 +3,9 @@
 * Discuss Bush, Greenberg + Berners Lee Reading
 * Discuss Self Portraits
 * Lecture: Material Logic
+* Sitemaps + Wireframes
 * Intro to CSS
-* Publishing Your Site: SFTP + Your F+M Server
+* Demo: Publishing Your Site: SFTP + Your F+M Server
 
 ***
 ##### Resources:
@@ -40,6 +41,6 @@
   * On your blog - please reflect on the Manovich texts. Post a link to your blog entry [by yr name in the section below](https://github.com/rebleo/emergingMedia2/wiki/Week-03#student-work) before 6pm on Sunday February 25.
 * Code:
   * Using HTML + CSS, create a main web page on your F + M server for this class. It does not have to be involved nor does it have to be at the root URL (ie: https://fm.hunter.cuny.edu/~myUsername). It can be a subdirectory if you like (ie: fm.hunter.cuny.edu/~myUsername/em2). Make sure **your current self portrait** is linked from this main page. From part 1, copy your current html code and create a new html file in a new directory with a different file path (URL) - to prepare for the other part of the code assignment below. When you are done prototyping locally - use an sftp client to upload these files to your server.
-  * Read through the documentation about [MDN Responsive Images](https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images) + do the exercise at the end. Create a webpage for it (you could call it week04 or hw 04, whatever you want - at link from your new class main page. 
+  * Read through the documentation about [MDN Responsive Images](https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images) + do the exercise at the end. Create a webpage for it - you could call it week04 or hw 04, whatever you want - at link from your new class main page. 
   
 ###### Student Work:
