@@ -56,7 +56,7 @@
 
 [Jihye - reading](http://em2.ahnjihye.com/2019/02/10/week-2/) [and webpage](http://em2.ahnjihye.com/2019/02/10/week-2-web-self-portrait/)
 
-[Amanda - reading](https://https://www.amandacmadden.com/amandas-blog/2019/2/10/bush-greenberg-berners-lee) and [and webpage](https://www.amandacmadden.com/amandas-blog/2019/2/10/self-portrait)
+Amanda - [reading](https://https://www.amandacmadden.com/amandas-blog/2019/2/10/bush-greenberg-berners-lee) and [webpage](https://www.amandacmadden.com/amandas-blog/2019/2/10/self-portrait)
 
 [Johnsy - reading](https://sejohnsy.blog/2019/02/10/week-2-bush-greenberg-berners-lee/)
 
