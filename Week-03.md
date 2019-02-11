@@ -21,6 +21,15 @@
   * [MDN - Image Tag](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/img)
   * [MDN - Video Tag](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/video)
   * [MDN - Audio Tag](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/audio)
+* File / URL Paths
+  * [Absolute vs. Relative File Paths](https://www.coffeecup.com/help/articles/absolute-vs-relative-pathslinks/)
+  * [Navigating File Paths w/ Unix](https://swcarpentry.github.io/shell-novice/02-filedir/)
+* Intro CSS
+  * [CSS Syntax Validation](https://jigsaw.w3.org/css-validator/#validate_by_uri)
+  * [MDN Intro CSS3](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS3)
+  * [MDNSimple Selectors](https://developer.mozilla.org/en-US/docs/Learn/CSS/Introduction_to_CSS/Simple_selectors)
+  * [MDN Nesting Selectors](https://developer.mozilla.org/en-US/docs/Learn/CSS/Introduction_to_CSS/Combinators_and_multiple_selectors)
+  * [MDN Attribute Selectors](https://developer.mozilla.org/en-US/docs/Learn/CSS/Introduction_to_CSS/Attribute_selectors)
 ###### Assignment:
 * Reading:
   * The Language of New Media - [Intro to Chapter 2 - The Interface](http://oldobjectsnewideas.com/_reading/Manovich_NewMedia_2.pdf) - Lev Manovich, 2001
