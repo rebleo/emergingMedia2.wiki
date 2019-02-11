@@ -2,7 +2,7 @@
 ###### In Class:
 * Discuss Bush, Greenberg + Berners Lee Reading
 * Discuss Self Portraits
-* Material Logic Slides
+* Lecture: Material Logic
 * Intro to CSS
 * Publishing Your Site: SFTP + Your F+M Server
 
