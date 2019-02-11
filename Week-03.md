@@ -21,6 +21,6 @@
   * [MDN - Audio Tag](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/audio)
 ###### Assignment:
 * Reading:
-  * 
+  * Software Takes Command - [Ch 1. Alan Kay's Universal Media Machine](http://oldobjectsnewideas.com/_reading/SoftwareTakesCommand_1.pdf) - Lev Manovich, 2013
 * [MDN Responsive Images Documentation + Exercise](https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images)
 ###### Student Work:
