@@ -7,7 +7,7 @@
 
 ***
 ##### Resources:
-* [Lynda HTML Essential Training](https://www.lynda.com/Web-Development-tutorials/HTML-Essential-Training/170427-2.html)
+* [Lynda HTML Essential Training](https://www.lynda.com/Web-Development-tutorials/HTML-Essential-Training/170427-2.html):
   4. Structuring Content
   5. Creating Links
   6. Creating Lists 
