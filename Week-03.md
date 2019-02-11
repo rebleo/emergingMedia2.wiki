@@ -9,9 +9,9 @@
 ##### Resources:
 * Lynda:
   * [HTML Essential Training](https://www.lynda.com/Web-Development-tutorials/HTML-Essential-Training/170427-2.html)
-  4. Structuring Content
-  5. Creating Links
-  6. Creating Lists 
+    4. Structuring Content
+    5. Creating Links
+    6. Creating Lists 
   * [CSS Essential Training](https://www.lynda.com/CSS-tutorials/CSS-Essential-Training-1/569190-2.html):
   1. Getting Started
   2. CSS Core
