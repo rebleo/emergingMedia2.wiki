@@ -15,6 +15,10 @@
   1. 1 - Getting Started
   2. 2 - CSS Core
   3. 3 - Typography
+* HTML:
+  * [MDN - Image Tag](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/img)
+  * [MDN - Video Tag](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/video)
+  * [MDN - Audio Tag](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/audio)
 ###### Assignment:
 * Reading:
   * 
