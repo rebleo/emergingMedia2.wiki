@@ -1,7 +1,8 @@
 ##### Monday February 11
 ###### In Class:
 * Discuss Bush, Greenberg + Berners Lee Reading
-* Look at + Dicuss Self Portraits
+* Discuss Self Portraits
+* Material Logic Slides
 * Intro to CSS
 * Publishing Your Site: SFTP + Your F+M Server
 
