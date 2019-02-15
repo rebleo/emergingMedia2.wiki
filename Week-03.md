@@ -6,7 +6,9 @@
 * Sitemaps + Wireframes
 * Intro to CSS
 * Demo: Publishing Your Site: SFTP + Your F+M Server - [Rebecca's Example Site](https://fm.hunter.cuny.edu/~leopoldr/em2/)
-
+***
+* [Class Notes](https://github.com/rebleo/emergingMedia2/blob/master/week03/week03.pdf)
+* [Intro CSS Code](https://github.com/rebleo/emergingMedia2/tree/master/week03/code)
 ***
 ##### Resources:
 * [Web Dev Books!!](http://oldobjectsnewideas.com/_reading/_webDevBooks.zip)
