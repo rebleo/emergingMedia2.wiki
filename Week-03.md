@@ -9,7 +9,7 @@
 ***
 * [Example F+M Site](https://fm.hunter.cuny.edu/~leopoldr/em2/)
 * [Class Notes](https://github.com/rebleo/emergingMedia2/blob/master/week03/week03.pdf)
-* [Intro CSS Code](https://github.com/rebleo/emergingMedia2/tree/master/week03/code)
+* [Intro CSS Code](https://github.com/rebleo/emergingMedia2/tree/master/week03/code) - Don't forget you can also see the Code by opening the Developer Tools when looking [here](https://fm.hunter.cuny.edu/~leopoldr/em2/)
 ***
 ##### Resources:
 * [Web Dev Books!!](http://oldobjectsnewideas.com/_reading/_webDevBooks.zip)
