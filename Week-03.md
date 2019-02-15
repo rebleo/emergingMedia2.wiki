@@ -5,7 +5,7 @@
 * Lecture: Material Logic
 * Sitemaps + Wireframes
 * Intro to CSS
-* Demo: Publishing Your Site: SFTP + Your F+M Server
+* Demo: Publishing Your Site: SFTP + Your F+M Server - [Rebecca's Example Site](https://fm.hunter.cuny.edu/~leopoldr/em2/)
 
 ***
 ##### Resources:
