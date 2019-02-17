@@ -47,3 +47,5 @@
   * Read through the documentation about [MDN Responsive Images](https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images) + do the exercise at the end. Create a webpage for it - you could call it week04 or hw 04, whatever you want - at link from your new class main page. 
   
 ###### Student Work:
+
+Amanda - [reading](https://www.amandacmadden.com/amandas-blog/2019/2/17/manovich)
