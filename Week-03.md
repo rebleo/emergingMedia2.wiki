@@ -51,3 +51,5 @@
 Amanda - [reading](https://www.amandacmadden.com/amandas-blog/2019/2/17/manovich)
 
 Alina - [F&M site](http://ima.hunter.cuny.edu/~mogollona/EM2/) and [reading](https://media196.com/2019/02/22/week-3-reading/)
+
+Katie - [reading](https://docudreams.blog/2019/02/22/week-3-reading/)
