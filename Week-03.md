@@ -63,3 +63,5 @@ Sara - [reading](http://www.carterconley.com/blog/2019/2/24/software-takes-comma
 Jordan- [reading](https://ihavetotellyouthis.wordpress.com/2019/02/24/free-to-augment-the-prosthetic-imaginary/)
 
 Johnsy - [reading & screenshots of hw](https://sejohnsy.blog/2019/02/24/week-4/)
+
+Eddy - [reading] (https://emergingmedia2lilylake.wordpress.com/2019/02/24/manovich/)
