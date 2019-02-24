@@ -55,3 +55,5 @@ Alina - [F&M site](http://ima.hunter.cuny.edu/~mogollona/EM2/) and [reading](htt
 Katie - [reading](https://docudreams.blog/2019/02/22/week-3-reading/)
 
 Jihye - [F+M Site](http://ima.hunter.cuny.edu/~ahnj/) and [reading](http://em2.ahnjihye.com/2019/02/23/week-3-reading/)
+
+G-man [reading](https://gmanlive.wordpress.com/2019/02/23/manovich/)
