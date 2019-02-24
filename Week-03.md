@@ -58,4 +58,4 @@ Jihye - [F+M Site](http://ima.hunter.cuny.edu/~ahnj/) and [reading](http://em2.a
 
 G-man - [Website](http://ima.hunter.cuny.edu/~dolang/) and [reading](https://gmanlive.wordpress.com/2019/02/23/manovich/)
 
-Sara - [reading](http://www.carterconley.com/blog/2019/2/24/software-takes-command-and-the-interface)
+Sara - [reading](http://www.carterconley.com/blog/2019/2/24/software-takes-command-and-the-interface) and [Website](http://ima.hunter.cuny.edu/~conleys/)
