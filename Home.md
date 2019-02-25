@@ -9,7 +9,7 @@ Welcome to the emergingMedia2 wiki!
 * Amanda M. - [Blog](https://www.amandacmadden.com/amandas-blog/) + [F+M Site](http://ima.hunter.cuny.edu/~maddena/)
 * Johnsy - [Blog](https://sejohnsy.blog/) + [F+M Site](http://ima.hunter.cuny.edu/~johnsrudes/)
 * Edward
-* Scarlett - [Blog](https://wordpress.com/block-editor/post/scarlettlingwood.home.blog/10) 
+* Scarlett - [Blog](https://wordpress.com/block-editor/post/scarlettlingwood.home.blog/10) +[F+M Site](http://ima.hunter.cuny.edu/~lingwoods/scarlettshwfolder/) 
 * Jordan - [Blog](https://ihavetotellyouthis.wordpress.com) + [F+M Site](http://ima.hunter.cuny.edu/~lordj/)
 * Amanda H - [Blog](https://henneberrya.wordpress.com/) + [F+M Site](http://ima.hunter.cuny.edu/~henneberrya/)
 * Alina - [Blog](https://media196.com/) + [F&M Site](http://ima.hunter.cuny.edu/~mogollona/)
