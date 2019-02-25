@@ -29,6 +29,6 @@
 ###### Assignment:
 * Read - The Rise of Network Society Chapter 1 [The Information Technology Revolution](http://oldobjectsnewideas.com/_reading/networkSocietyCh1.pdf) - Manuel Castells, 1996
 * On your blog - please reflect on the Manovich texts. Post a link to your blog entry [by yr name in the section below](https://github.com/rebleo/emergingMedia2/wiki/Week-04#student-work) before 6pm on Sunday March 3.
-* Create a web page for this week's homework on your FM server. Invent a fictional or futuristic product, service or app (a program that records your dreams for example) + using HTML + CSS, create an UI (user interface) for it. Imagine how the viewer will interact w/ and get feedback from your interface. It's probably best to make a wireframe or map before you start coding.
+* Create a web page for this week's homework on your FM server. Invent a fictional or futuristic product, service or app (a program that records your dreams for example) and sketch out a wireframe for it. Then, using HTML + CSS, create an UI (user interface) for it. Imagine how the viewer will interact w/ and get feedback from your interface/program.
 
 ###### Student Work:
