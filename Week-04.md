@@ -27,6 +27,8 @@
 * [Box Model For In-Line Elements](https://hacks.mozilla.org/2015/03/understanding-inline-box-model/)
 * [Chrome Developer Tools](https://developers.google.com/web/tools/chrome-devtools/)
 ###### Assignment:
-  * 
+* Read - The Rise of Network Society Chapter 1 [The Information Technology Revolution](http://oldobjectsnewideas.com/_reading/networkSocietyCh1.pdf) - Manuel Castells, 1996
+* On your blog - please reflect on the Manovich texts. Post a link to your blog entry [by yr name in the section below](https://github.com/rebleo/emergingMedia2/wiki/Week-04#student-work) before 6pm on Sunday March 3.
+* Create another HTML page for this week's homework. 
 
 ###### Student Work:
