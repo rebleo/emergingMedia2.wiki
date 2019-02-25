@@ -9,11 +9,10 @@
 
 ***
 ##### Resources:
-* CSS:
-  * [CSS Border Styles](https://developer.mozilla.org/en-US/docs/Web/CSS/border-style#Values)
-  * [CSS Padding](https://developer.mozilla.org/en-US/docs/Web/CSS/padding#Syntax)
-  * [CSS Flexbox](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Flexbox)
-  * [MDN Centering an Element](https://developer.mozilla.org/en-US/docs/Web/CSS/Layout_cookbook/Center_an_element)
+* [CSS Border Styles](https://developer.mozilla.org/en-US/docs/Web/CSS/border-style#Values)
+* [CSS Padding](https://developer.mozilla.org/en-US/docs/Web/CSS/padding#Syntax)
+* [CSS Flexbox](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Flexbox)
+* [MDN Centering an Element](https://developer.mozilla.org/en-US/docs/Web/CSS/Layout_cookbook/Center_an_element)
  * [Intro CSS3](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS3)
   * [Simple Selectors](https://developer.mozilla.org/en-US/docs/Learn/CSS/Introduction_to_CSS/Simple_selectors)
   * [Nesting Selectors](https://developer.mozilla.org/en-US/docs/Learn/CSS/Introduction_to_CSS/Combinators_and_multiple_selectors)
