@@ -68,4 +68,4 @@ Eddy - [reading](https://emergingmedia2lilylake.wordpress.com/2019/02/24/manovic
 
 Dongni-[Screen Recording of my F+M Site](https://dongniyang.home.blog/2019/02/24/screen-recording-of-week-3-4-homework/)and [reading](https://dongniyang.home.blog/2019/02/24/week-3-reading-manovich/)
 
-Scarlett-[reading](https://wordpress.com/block-editor/post/scarlettlingwood.home.blog/20)
+Scarlett-[reading](https://wordpress.com/block-editor/post/scarlettlingwood.home.blog/20)(http://ima.hunter.cuny.edu/~lingwoods/emergingmedia2/)
