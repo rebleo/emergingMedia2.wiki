@@ -48,7 +48,7 @@
   
 ###### Student Work:
 
-Amanda - [reading](https://www.amandacmadden.com/amandas-blog/2019/2/17/manovich)
+Amanda - [reading](https://www.amandacmadden.com/amandas-blog/2019/2/17/manovich) + [site](http://ima.hunter.cuny.edu/~maddena/em2/)
 
 Alina - [F&M site](http://ima.hunter.cuny.edu/~mogollona/EM2/) and [reading](https://media196.com/2019/02/22/week-3-reading/)
 
