@@ -9,6 +9,7 @@
 
 ***
 ##### Resources:
+* [Class Notes + Code](https://github.com/rebleo/emergingMedia2/tree/master/week04)
 * [CSS Border Styles](https://developer.mozilla.org/en-US/docs/Web/CSS/border-style#Values)
 * [CSS Padding](https://developer.mozilla.org/en-US/docs/Web/CSS/padding#Syntax)
 * [CSS Flexbox](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Flexbox)
