@@ -60,7 +60,7 @@ G-man - [Website](http://ima.hunter.cuny.edu/~dolang/) and [reading](https://gma
 
 Sara - [reading](http://www.carterconley.com/blog/2019/2/24/software-takes-command-and-the-interface) and [Website](http://ima.hunter.cuny.edu/~conleys/)
 
-Jordan- [reading](https://ihavetotellyouthis.wordpress.com/2019/02/24/free-to-augment-the-prosthetic-imaginary/) and [website] http://ima.hunter.cuny.edu/~lordj/index.html
+Jordan- [reading](https://ihavetotellyouthis.wordpress.com/2019/02/24/free-to-augment-the-prosthetic-imaginary/) and [website](http://ima.hunter.cuny.edu/~lordj/index.html)
 
 Johnsy - [reading & screenshots of hw](https://sejohnsy.blog/2019/02/24/week-4/)
 
