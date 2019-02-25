@@ -61,6 +61,6 @@ Amanda - [reading](https://www.amandacmadden.com/amandas-blog/2019/2/10/bush-gre
 [Johnsy - reading](https://sejohnsy.blog/2019/02/10/week-2-bush-greenberg-berners-lee/)
 
 [Scarlett - reading](https://wordpress.com/block-editor/post/scarlettlingwood.home.blog/18/) and 
-[webpage](http://localhost:8000/untitled.html)
+[webpage](http://ima.hunter.cuny.edu/~lingwoods/emergingmedia2/)
 
 [Sara - reading](http://www.carterconley.com/blog/)[and webpage](http://www.carterconley.com/blog/2019/2/10/webpage)
