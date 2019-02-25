@@ -64,7 +64,7 @@ Jordan- [reading](https://ihavetotellyouthis.wordpress.com/2019/02/24/free-to-au
 
 Johnsy - [reading & screenshots of hw](https://sejohnsy.blog/2019/02/24/week-4/)
 
-Eddy - [reading](https://emergingmedia2lilylake.wordpress.com/2019/02/24/manovich/)[website](https://i.ibb.co/tDDS8Zx/Screen-Shot-2019-02-24-at-8-44-12-PM.png)
+Eddy - [reading](https://emergingmedia2lilylake.wordpress.com/2019/02/24/manovich/) & [website](https://i.ibb.co/tDDS8Zx/Screen-Shot-2019-02-24-at-8-44-12-PM.png)
 
 Dongni-[Screen Recording of my F+M Site](https://dongniyang.home.blog/2019/02/24/screen-recording-of-week-3-4-homework/)and [reading](https://dongniyang.home.blog/2019/02/24/week-3-reading-manovich/)
 
