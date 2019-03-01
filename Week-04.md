@@ -33,3 +33,4 @@
 * Create a web page for this week's homework on your FM server. Invent a fictional or futuristic product, service or app (a program that records your dreams for example) and sketch out a wireframe for it. Then, using HTML + CSS, create an UI (user interface) for it. Imagine how the viewer will interact w/ and get feedback from your interface/program.
 
 ###### Student Work:
+Alina - [reading] (https://media196.com/2019/03/01/week-4-the-rise-of-network-society/)
