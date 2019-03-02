@@ -37,4 +37,4 @@ Alina - [reading](https://media196.com/2019/03/01/week-4-the-rise-of-network-soc
 
 G-man - [reading](https://gmanlive.wordpress.com/2019/03/01/castells/) + [Website](http://ima.hunter.cuny.edu/~dolang/wk5website)
 
-Jordan - [reading](https://wordpress.com/post/ihavetotellyouthis.wordpress.com/83)
+Jordan - [reading](https://ihavetotellyouthis.wordpress.com/2019/03/02/a-deep-or-precipitous-cleft-the-information-technology-revolution/)
