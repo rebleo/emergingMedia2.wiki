@@ -35,4 +35,4 @@
 ###### Student Work:
 Alina - [reading](https://media196.com/2019/03/01/week-4-the-rise-of-network-society/)
 
-G-man - [reading](https://gmanlive.wordpress.com/2019/03/01/castells/)
+G-man - [reading](https://gmanlive.wordpress.com/2019/03/01/castells/) + [Website](http://ima.hunter.cuny.edu/~dolang/wk5website)
