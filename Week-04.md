@@ -44,3 +44,5 @@ Katie - [reading](https://docudreams.blog/2019/03/03/week-4-assignment/)
 Johnsy - [reading](https://sejohnsy.blog/2019/03/03/week-5/)
 
 Amanda - [reading](https://www.amandacmadden.com/amandas-blog/)
+
+Scarlett- [reading](https://wordpress.com/block-editor/post/scarlettlingwood.home.blog/22)
