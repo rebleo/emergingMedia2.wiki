@@ -33,17 +33,3 @@
   * [Viewport Meta Tag](https://developer.mozilla.org/en-US/docs/Mozilla/Mobile/Viewport_meta_tag)
   * [Mobile First](https://responsivedesign.is/strategy/page-layout/mobile-first/)
   * [MDN Grid Layout](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Grid_Layout/Relationship_of_Grid_Layout)
-##### Inspiration:
-* Good website design!
-  * [SiteInspire](https://www.siteinspire.com)
-  * [Brutalist Websites](http://brutalistwebsites.com)
-  * [SiteSee](https://sitesee.co/)
-  * [Awwwards](https://www.awwwards.com/websites/)
-* Good web typography!  
-  * [Google Font API](https://developers.google.com/fonts/)
-  * [Google Chrome Plug-in - What Font is that?](https://chrome.google.com/webstore/detail/whatfont/jabopobgcpjmedljpbcaablpmlmfcogm)
-  * [Typewolf](https://www.typewolf.com/)
-  * [Fonts in Use](https://fontsinuse.com/)
-  * [Canva - Font Pairing](https://www.canva.com/learn/the-ultimate-guide-to-font-pairing/)
-  * [Canva - Font Pairing Tool](https://www.canva.com/font-combinations)
-  * [Type.io](http://typ.io/)
