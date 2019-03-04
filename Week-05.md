@@ -10,6 +10,8 @@
   * [MDN header tag](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/header)
   * [MDN footer tag](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/footer)
   * [MDN navigation tag](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/nav)
+* CSS Flexbox - [Froggy Game](https://flexboxfroggy.com/)
+* CSS Grid - [Garden Game](https://cssgridgarden.com/)
 * CSS:
   * [MDN box-sizing](https://developer.mozilla.org/en-US/docs/Web/CSS/box-sizing)
   * [Text Overflow](https://developer.mozilla.org/en-US/docs/Web/CSS/text-overflow)
