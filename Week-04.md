@@ -52,3 +52,6 @@ Sara - [reading](https://carter-conley-xd8f.squarespace.com/blog/2019/3/3/inform
 Eddy [reading](https://emergingmedia2lilylake.wordpress.com/2019/03/04/reflection-week-4/) and screenshots of website https://ibb.co/RjkHH21
 https://ibb.co/T29SYjy
 https://ibb.co/DY0GDTz
+
+Jihye - [reading](http://em2.ahnjihye.com/2019/03/04/week-4-reading/) and [website](http://ima.hunter.cuny.edu/~ahnj/app.html)
+
