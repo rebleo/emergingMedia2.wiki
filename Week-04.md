@@ -49,4 +49,6 @@ Scarlett- [reading](https://wordpress.com/block-editor/post/scarlettlingwood.hom
 
 Sara - [reading](https://carter-conley-xd8f.squarespace.com/blog/2019/3/3/information-technology-revolution)
 
-Eddy [reading](https://emergingmedia2lilylake.wordpress.com/2019/03/04/reflection-week-4/)
+Eddy [reading](https://emergingmedia2lilylake.wordpress.com/2019/03/04/reflection-week-4/) and screenshots of website https://ibb.co/RjkHH21
+https://ibb.co/T29SYjy
+https://ibb.co/DY0GDTz
