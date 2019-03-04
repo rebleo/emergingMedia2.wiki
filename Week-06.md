@@ -4,7 +4,6 @@
 
 ***
 ##### Resources:
-##### Resources:
 * CSS Grids: 
   * [MDN Grid](https://developer.mozilla.org/en-US/docs/Web/CSS/grid)
   * [MDN Grid Layout](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Grid_Layout)
