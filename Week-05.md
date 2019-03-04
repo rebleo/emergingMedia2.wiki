@@ -1,10 +1,7 @@
 ##### Monday March 4
-###### In Class:
+❄️❄️❄️ Snow day ❄️❄️❄️
 
 
 ***
 ##### Resources:
-###### Assignment:
-  * 
 
-###### Student Work:
