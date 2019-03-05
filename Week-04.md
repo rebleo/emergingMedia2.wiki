@@ -55,3 +55,4 @@ https://ibb.co/DY0GDTz
 
 Jihye - [reading](http://em2.ahnjihye.com/2019/03/04/week-4-reading/) and [website](http://ima.hunter.cuny.edu/~ahnj/app.html)
 
+Dongni - [reading](https://dongniyang.home.blog/2019/03/05/week-4-reading/) and [website](http://ima.hunter.cuny.edu/Desktop/Hunter/EM2/Week3/_code_1/FuturisticThings.html)
