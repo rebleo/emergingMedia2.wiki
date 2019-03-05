@@ -43,7 +43,7 @@ Katie - [reading](https://docudreams.blog/2019/03/03/week-4-assignment/)
 
 Johnsy - [reading](https://sejohnsy.blog/2019/03/03/week-5/) and [website attempt](https://sejohnsy.blog/2019/03/04/wireframe-implementation-attempts/)
 
-Amanda - [reading](https://www.amandacmadden.com/amandas-blog/)
+Amanda - [reading](https://www.amandacmadden.com/amandas-blog/) + [site](http://ima.hunter.cuny.edu/~maddena/em2/dreammachine/index.html)
 
 Scarlett- [reading](https://wordpress.com/block-editor/post/scarlettlingwood.home.blog/22)
 
