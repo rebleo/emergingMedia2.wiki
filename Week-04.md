@@ -39,7 +39,7 @@ G-man - [reading](https://gmanlive.wordpress.com/2019/03/01/castells/) + [Websit
 
 Jordan - [reading](https://ihavetotellyouthis.wordpress.com/2019/03/02/a-deep-or-precipitous-cleft-the-information-technology-revolution/)
 
-Katie - [reading](https://docudreams.blog/2019/03/03/week-4-assignment/)
+Katie - [reading](https://docudreams.blog/2019/03/03/week-4-assignment/) + [site](https://docudreams.blog/2019/03/08/week-4-assignment-app/)
 
 Johnsy - [reading](https://sejohnsy.blog/2019/03/03/week-5/) and [website attempt](https://sejohnsy.blog/2019/03/04/wireframe-implementation-attempts/)
 
