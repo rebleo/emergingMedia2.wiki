@@ -34,5 +34,5 @@
   * [The Poetic Computation Reader](http://poeticcomputation.info/) - Taeyoon Choi
   * [Hyperallergic on Refiguring the Future](https://hyperallergic.com/487104/between-body-and-machine-a-new-humanism-is-imagined/) - Anna Cahn
   * [History of Net Art]() - Rachel Greene
-
+* Do: 
 ###### Student Work:
