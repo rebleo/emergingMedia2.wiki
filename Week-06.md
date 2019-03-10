@@ -30,9 +30,11 @@
   * [Lynda Tutorial CSS Animation](https://www.lynda.com/CSS-tutorials/CSS-Animation/439683-2.html)
 
 ###### Assignment:
+
 * Read: 
   * [The Poetic Computation Reader](http://poeticcomputation.info/) - Taeyoon Choi
-  * [Hyperallergic on Refiguring the Future](https://hyperallergic.com/487104/between-body-and-machine-a-new-humanism-is-imagined/) - Anna Cahn
   * [History of Net Art]() - Rachel Greene
+  * [Hyperallergic on Refiguring the Future](https://hyperallergic.com/487104/between-body-and-machine-a-new-humanism-is-imagined/) - Anna Cahn
+* Blog: Write a blog post in response to the Choi reading. 
 * Do: 
 ###### Student Work:
