@@ -1,6 +1,9 @@
 ##### Monday March 11
 ###### In Class:
-
+* Discuss Info Tech Revolution Reading
+* Discuss Imaginary Interface Sites
+* Montage + Netart
+* CSS - Animations, Grids
 
 ***
 ##### Resources:
