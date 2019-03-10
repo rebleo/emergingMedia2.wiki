@@ -1,6 +1,7 @@
 ##### Monday March 18
 ##### Field Trip
-* [Programmed: Rules, Codes, and Choreographies in Art, 1965–2018](https://whitney.org/exhibitions/programmed) AND [Refiguring the Future](http://www.205hudsongallery.org/calendar/2018/02/09/refiguringthefuture)
+* The Whitney Museum - [Programmed: Rules, Codes, and Choreographies in Art, 1965–2018](https://whitney.org/exhibitions/programmed)
+* Hunter 205 Hudson Gallery - [Refiguring the Future](http://www.205hudsongallery.org/calendar/2018/02/09/refiguringthefuture)
 
 ##### HW:
 * Read: 
