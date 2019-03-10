@@ -2,7 +2,7 @@
 ###### In Class:
 * Discuss Info Tech Revolution Reading
 * Discuss Imaginary Interface Sites
-* Ntwrks + Montage + Netart
+* Ntwrks + Montage
 * CSS - Animations, Grids
 
 ***
