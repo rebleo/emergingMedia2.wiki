@@ -33,7 +33,7 @@
 
 * Read: 
   * [The Poetic Computation Reader](http://poeticcomputation.info/) - Taeyoon Choi
-  * [History of Net Art](http://oldobjectsnewideas.com/_reading/greene_netart.pdf) - Rachel Greene
+  * [WEb Work - A History of Internet Art](http://oldobjectsnewideas.com/_reading/greene_netart.pdf) - Rachel Greene
   * [Hyperallergic on Refiguring the Future](https://hyperallergic.com/487104/between-body-and-machine-a-new-humanism-is-imagined/) - Anna Cahn
 * Blog: Write a blog post in response to the Choi reading. 
 * Do: 
