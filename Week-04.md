@@ -37,7 +37,7 @@ Alina - [reading](https://media196.com/2019/03/01/week-4-the-rise-of-network-soc
 
 G-man - [reading](https://gmanlive.wordpress.com/2019/03/01/castells/) + [Website](http://ima.hunter.cuny.edu/~dolang/wk5website)
 
-Jordan - [reading](https://ihavetotellyouthis.wordpress.com/2019/03/02/a-deep-or-precipitous-cleft-the-information-technology-revolution/)
+Jordan - [reading](https://ihavetotellyouthis.wordpress.com/2019/03/02/a-deep-or-precipitous-cleft-the-information-technology-revolution/) and [website](http://ima.hunter.cuny.edu/~lordj/crediteraser/)
 
 Katie - [reading](https://docudreams.blog/2019/03/03/week-4-assignment/) + [site](https://docudreams.blog/2019/03/08/week-4-assignment-app/)
 
