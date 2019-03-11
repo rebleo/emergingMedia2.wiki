@@ -41,7 +41,7 @@ Jordan - [reading](https://ihavetotellyouthis.wordpress.com/2019/03/02/a-deep-or
 
 Katie - [reading](https://docudreams.blog/2019/03/03/week-4-assignment/) + [site](https://docudreams.blog/2019/03/08/week-4-assignment-app/)
 
-Johnsy - [reading](https://sejohnsy.blog/2019/03/03/week-5/) and [website attempt](https://sejohnsy.blog/2019/03/04/wireframe-implementation-attempts/)
+Johnsy - [reading](https://sejohnsy.blog/2019/03/03/week-5/) and [website attempt](https://sejohnsy.blog/2019/03/04/wireframe-implementation-attempts/) and [F+M site](http://ima.hunter.cuny.edu/~sarahj/)
 
 Amanda - [reading](https://www.amandacmadden.com/amandas-blog/) + [site](http://ima.hunter.cuny.edu/~maddena/em2/dreammachine/index.html)
 
