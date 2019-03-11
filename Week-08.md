@@ -4,7 +4,4 @@
 
 ***
 ##### Resources:
-###### Assignment:
-  * 
-
 ###### Student Work:
