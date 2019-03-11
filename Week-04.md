@@ -45,8 +45,8 @@ Johnsy - [reading](https://sejohnsy.blog/2019/03/03/week-5/) and [website attemp
 
 Amanda - [reading](https://www.amandacmadden.com/amandas-blog/) + [site](http://ima.hunter.cuny.edu/~maddena/em2/dreammachine/index.html)
 
-Scarlett- [reading](https://wordpress.com/block-editor/post/scarlettlingwood.home.blog/22) + [site]
-(http://ima.hunter.cuny.edu/~lingwoods/codeforrebeccasclass/wireframe.html)
+Scarlett- [reading](https://wordpress.com/block-editor/post/scarlettlingwood.home.blog/22) + 
+[site](http://ima.hunter.cuny.edu/~lingwoods/codeforrebeccasclass/wireframe.html)
 
 Sara - [reading](https://carter-conley-xd8f.squarespace.com/blog/2019/3/3/information-technology-revolution)
 
