@@ -6,6 +6,7 @@
 ##### HW:
 * Read: 
   * [The Secret History of Women in Coding](https://www.nytimes.com/2019/02/13/magazine/women-coding-computer-programming.html?action=click&module=Well&pgtype=Homepage&section=The%20New%20York%20Times%20Magazine) - Clive Thompson
+  * [(W)rapped Space: The Architecture of Hip Hop](http://oldobjectsnewideas.com/_reading/warped_space.pdf) - Craig L. Wilkins
 * Blog:
 
 
