@@ -1,9 +1,9 @@
 ##### Monday March 11
 ###### In Class:
 * Discuss Info Tech Revolution Reading
-* Discuss Imaginary Interface Sites
 * Ntwrks + Montage
 * CSS - Review Flexbox + Animations
+* Discuss Imaginary Interface Sites
 
 ***
 ##### Resources:
