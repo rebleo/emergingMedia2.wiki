@@ -36,5 +36,7 @@
   * [Web Work - A History of Internet Art](http://oldobjectsnewideas.com/_reading/greene_netart.pdf) - Rachel Greene
   * [Hyperallergic on Refiguring the Future](https://hyperallergic.com/487104/between-body-and-machine-a-new-humanism-is-imagined/) - Anna Cahn
 * Blog: Write a blog post in response to the Choi reading. Post a link to your blog entry by yr name in the section below before 6pm on Sunday March 17.
-* Do: 
+* Do: Challenging yourself to use new HTML + CSS elements and properties create a net art piece. This can be an extension of your current body of work or a sketch for multimedia + networked ideas you're having. You will have two weeks to work on this so consider it a double homework, both in your technological prowess and conceptual process. Use this assignment to start generating ideas for your midterm project. Post a link to your new artwork / website [here](https://github.com/rebleo/emergingMedia2/wiki/Week-08#student-work).
+
 ###### Student Work:
+* Blog post + 
