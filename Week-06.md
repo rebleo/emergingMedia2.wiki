@@ -42,4 +42,4 @@
 * Do: Challenging yourself to use new HTML + CSS elements and properties create a net art piece. This can be an extension of your current body of work or a sketch for multimedia + networked ideas you're having. You will have two weeks to work on this so consider it a double homework, both in your technological prowess and conceptual process. Post a link to your new artwork / website [here](https://github.com/rebleo/emergingMedia2/wiki/Week-08#student-work).
 
 ###### Student Work:
-
+Jordan- [Reading](https://ihavetotellyouthis.wordpress.com/2019/03/12/the-an-archival-drive-forgetting-to-remember-itself/)
