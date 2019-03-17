@@ -53,3 +53,5 @@ Katie - [reading](https://docudreams.blog/2019/03/17/week-6-reading/)
 Johnsy - [Reading](https://sejohnsy.blog/2019/03/17/choi-response/)
 
 Amanda - [Reading](https://www.amandacmadden.com/amandas-blog/)
+
+Sara - [Reading](http://www.carterconley.com/blog/2019/3/17/saboteurs-of-big-daddy-mainframe-or-the-human-in-machine)
