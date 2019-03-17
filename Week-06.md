@@ -50,3 +50,5 @@ G-man - [Reading](https://gmanlive.wordpress.com/2019/03/16/choi/)
 
 Katie - [reading](https://docudreams.blog/2019/03/17/week-6-reading/)
 
+Johnsy - [Reading](https://sejohnsy.blog/2019/03/17/choi-response/)
+
