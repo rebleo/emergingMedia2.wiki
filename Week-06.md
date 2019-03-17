@@ -56,4 +56,4 @@ Amanda - [Reading](https://www.amandacmadden.com/amandas-blog/)
 
 Sara - [Reading](http://www.carterconley.com/blog/2019/3/17/saboteurs-of-big-daddy-mainframe-or-the-human-in-machine)
 
-Eddy - [Reading] PW: 12345678910 (https://emergingmedia2lilylake.wordpress.com/2019/03/17/poetic-computation/)
+Eddy - [Reading](https://emergingmedia2lilylake.wordpress.com/2019/03/17/poetic-computation/)
