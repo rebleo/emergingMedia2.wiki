@@ -60,4 +60,4 @@ Eddy - [Reading](https://emergingmedia2lilylake.wordpress.com/2019/03/17/poetic-
 
 Jihye - [Reading](http://em2.ahnjihye.com/2019/03/17/week-6-reading/)
 
-Dongni - [Reading] (https://wordpress.com/block-editor/post/dongniyang.home.blog/57)
+Dongni - [Reading](https://wordpress.com/block-editor/post/dongniyang.home.blog/57)
