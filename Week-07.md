@@ -8,5 +8,6 @@
   * [The Secret History of Women in Coding](https://www.nytimes.com/2019/02/13/magazine/women-coding-computer-programming.html?action=click&module=Well&pgtype=Homepage&section=The%20New%20York%20Times%20Magazine) - Clive Thompson
   * [(W)rapped Space: The Architecture of Hip Hop](http://oldobjectsnewideas.com/_reading/warped_space.pdf) - Craig L. Wilkins
 * Blog:
-
+  * Pick at least one work from the Whitney / Hudson 205 shows to write a blog post about.
+* Do: Challenging yourself to use new HTML + CSS elements and properties create a net art piece. This can be an extension of your current body of work or a sketch for multimedia + networked ideas you're having. You will have two weeks to work on this so consider it a double homework, both in your technological prowess and conceptual process. Post a link to your new artwork / website [here](https://github.com/rebleo/emergingMedia2/wiki/Week-08#student-work).
 
