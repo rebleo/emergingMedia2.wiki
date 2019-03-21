@@ -1,6 +1,7 @@
 ##### Monday March 25
-###### In Class:
-
+* Discuss Whitney Visit
+* Critique Projects
+* Intro to Programming w/ p5.js
 
 ***
 ##### Resources:
