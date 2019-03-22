@@ -44,7 +44,7 @@
 ###### Student Work:
 Jordan- [Reading](https://ihavetotellyouthis.wordpress.com/2019/03/12/the-an-archival-drive-forgetting-to-remember-itself/)
 
-Alina - [Reading](https://media196.com/2019/03/13/week-poetic-computation/)
+Alina - [Reading](https://media196.com/2019/03/13/week-poetic-computation/) & [Website](http://ima.hunter.cuny.edu/~mogollona/EM2/Assign4/index2.html)
 
 G-man - [Reading](https://gmanlive.wordpress.com/2019/03/16/choi/)
 
