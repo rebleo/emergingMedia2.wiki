@@ -11,6 +11,6 @@
   * Pick at least one work from the Whitney / Hudson 205 shows to write a blog post about.
 * Do: Challenging yourself to use new HTML + CSS elements and properties create a net art piece. This can be an extension of your current body of work or a sketch for multimedia + networked ideas you're having. You will have two weeks to work on this so consider it a double homework, both in your technological prowess and conceptual process. Post a link to your new artwork / website [here](https://github.com/rebleo/emergingMedia2/wiki/Week-08#student-work).
 
-Amanda - [Reading](https://www.amandacmadden.com/amandas-blog/)
+Amanda - [Whitney response](https://www.amandacmadden.com/amandas-blog/)
 
 Jordan - [Response to exhibitions](https://ihavetotellyouthis.wordpress.com/2019/03/23/instructions-and-programs-rules-codes-choreographies-figures/)
