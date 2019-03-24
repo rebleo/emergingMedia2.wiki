@@ -6,7 +6,7 @@
 
 
 ***
-* [Voyages From Around the World](https://www.nytimes.com/interactive/2018/09/21/magazine/voyages-travel-sounds-from-the-world.html)
+
 ##### Resources:
 * [Mozilla Developer Network - Intro to JS](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Introduction)
 * [Lynda - JS Essential Training](https://www.lynda.com/JavaScript-tutorials/JavaScript-Essential-Training/574716-2.html)
@@ -18,4 +18,7 @@
 * [JS Books](https://jsbooks.revolunet.com/)
 * [Code Academy](https://www.codecademy.com/)
 
+###### Interactive Stories:
+* [Voyages From Around the World](https://www.nytimes.com/interactive/2018/09/21/magazine/voyages-travel-sounds-from-the-world.html) - NYTimes, 2018
+* [Rainforest](https://www.theguardian.com/sustainable-business/ng-interactive/2014/nov/10/palm-oil-rainforest-cupboard-interactive) - The Guardian, 2014
 ###### Student Work:
