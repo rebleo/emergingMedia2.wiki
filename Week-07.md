@@ -20,3 +20,5 @@ Dongni - [Response to the exhibition](https://dongniyang.home.blog/2019/03/24/pr
 G-man - [Whitney Exhibition Response](https://gmanlive.wordpress.com/2019/03/23/cheng-baby/)
 
 Jihye - [Whitney response](http://em2.ahnjihye.com/2019/03/24/week-7-whitney-response/)
+
+Johnsy - [Whitney response](https://sejohnsy.blog/2019/03/24/64/)
