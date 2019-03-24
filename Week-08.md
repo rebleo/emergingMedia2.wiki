@@ -15,7 +15,8 @@
 
 ##### Resources:
 * [Mozilla Developer Network - Intro to JS](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Introduction)
-* [JS Objects](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects)
+  * [Event Reference](https://developer.mozilla.org/en-US/docs/Web/Events)
+  * [JS Objects](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects)
   * Variables
     * [var](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/var)
     * [let](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/let)
