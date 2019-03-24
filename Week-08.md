@@ -3,6 +3,12 @@
 * Discuss Whitney Visit + Readings
 * Critique Net Art Projects
 * Intro to JavaScript
+  * Syntax
+  * Data Types
+  * Variables + Arrays
+  * Arithmetic + Logical Operators
+  * Expressions
+  * Events
 
 ***
 
