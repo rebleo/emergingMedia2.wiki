@@ -4,6 +4,7 @@
 
 ***
 ##### Resources:
+* [JQuery](https://jquery.com/)
 ###### Assignment:
   * 
 
