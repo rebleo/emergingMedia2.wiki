@@ -33,4 +33,9 @@
 * Read:
   * [What is Web 2.0](https://www.oreilly.com/pub/a/web2/archive/what-is-web-20.html) - Tim O'Reilly, 2005
   * [Web Squared](https://conferences.oreilly.com/web2summit/web2009/public/schedule/detail/10194) - Tim O’Reilly and John Battelle, 2009
+* Watch: 
+  * [Coding Rainbow Chapter 1.1](https://www.youtube.com/watch?v=yPWkPOfnGsw&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
+  * [Coding Rainbow Chpater 1.2](https://www.youtube.com/watch?v=MXs1cOlidWs&index=2&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
+* Do:
+  * Create a [p5.js web editor](https://editor.p5js.org/) account. 
 ###### Student Work:
