@@ -1,6 +1,5 @@
 ##### Monday April 8
-###### In Class:
-
+* Special Guest Jasmine Soltani Talks to us about Tech + the Environment
 
 ***
 ##### Resources:
