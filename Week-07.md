@@ -22,3 +22,5 @@ G-man - [Whitney Exhibition Response](https://gmanlive.wordpress.com/2019/03/23/
 Jihye - [Whitney response](http://em2.ahnjihye.com/2019/03/24/week-7-whitney-response/)
 
 Johnsy - [Whitney response](https://sejohnsy.blog/2019/03/24/64/)
+
+Katie - [Whitney](https://docudreams.blog/2019/03/24/week-7-whitney-exhibit/)
