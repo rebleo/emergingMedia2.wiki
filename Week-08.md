@@ -15,6 +15,15 @@
 
 ##### Resources:
 * [Mozilla Developer Network - Intro to JS](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Introduction)
+* [JS Objects](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects)
+  * Variables
+    * [var](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/var)
+    * [let](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/let)
+    * [const](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/const)
+  * [Array](https://developer.mozilla.org/en-US/docs/Glossary/array)
+    * [.splice](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/splice?v=example)
+    * [.push](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/push)
+  * [String Styling](https://google.github.io/styleguide/jsguide.html#features-strings-use-single-quotes)
 * [Lynda - JS Essential Training](https://www.lynda.com/JavaScript-tutorials/JavaScript-Essential-Training/574716-2.html)
   * Introduction
   1. JavaScript: An Introduction
