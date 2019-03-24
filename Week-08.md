@@ -7,5 +7,8 @@
 
 ***
 ##### Resources:
-* [Getting Started w/ Bootstrap.js](https://getbootstrap.com/docs/4.3/getting-started/download/)
+* Bootstrap
+  * [Getting Started w/ Bootstrap.js](https://getbootstrap.com/docs/4.3/getting-started/download/)
+* JavaScript
+  * [Lynda - JS Essential Training](https://www.lynda.com/JavaScript-tutorials/JavaScript-Essential-Training/574716-2.html)
 ###### Student Work:
