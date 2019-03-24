@@ -6,6 +6,7 @@
 
 
 ***
+* [Voyages From Around the World](https://www.nytimes.com/interactive/2018/09/21/magazine/voyages-travel-sounds-from-the-world.html)
 ##### Resources:
 * [Mozilla Developer Network - Intro to JS](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Introduction)
 * [Lynda - JS Essential Training](https://www.lynda.com/JavaScript-tutorials/JavaScript-Essential-Training/574716-2.html)
