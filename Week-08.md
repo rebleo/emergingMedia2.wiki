@@ -2,7 +2,7 @@
 * Discuss Snow day make up
 * Discuss Whitney Visit + Readings
 * Critique Net Art Projects
-* Intro to Bootstrap.js
+* Intro to JavaScript
 
 
 ***
