@@ -57,4 +57,5 @@
 ###### Student Work:
 
 Jihye - [Week 7 net art](http://ima.hunter.cuny.edu/~ahnj/week07.html)
+
 Johnsy - [W6/7](http://ima.hunter.cuny.edu/~sarahj/em2/week6/week6.html)
