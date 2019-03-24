@@ -18,3 +18,5 @@ Jordan - [Response to exhibitions](https://ihavetotellyouthis.wordpress.com/2019
 Dongni - [Response to the exhibition](https://dongniyang.home.blog/2019/03/24/programmed-rules-codes-and-choreographies-in-art-1965-2018/)
 
 G-man - [Whitney Exhibition Response](https://gmanlive.wordpress.com/2019/03/23/cheng-baby/)
+
+Jihye - [Whitney response](http://em2.ahnjihye.com/2019/03/24/week-7-whitney-response/)
