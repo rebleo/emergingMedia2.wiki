@@ -1,7 +1,7 @@
 ##### Monday March 25
 * Discuss Snow day make up
 * Discuss Whitney Visit + Readings
-* Critique Projects
+* Critique Net Art Projects
 * Intro to Bootstrap.js
 
 
