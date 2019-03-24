@@ -19,6 +19,7 @@
 * [Code Academy](https://www.codecademy.com/)
 
 ###### Interactive Stories:
+* [American Elect](https://www.theguardian.com/world/interactive/2012/nov/06/america-elect-graphic-novel) - The Guardian, 2012
 * [Voyages From Around the World](https://www.nytimes.com/interactive/2018/09/21/magazine/voyages-travel-sounds-from-the-world.html) - NYTimes, 2018
 * [Rainforest](https://www.theguardian.com/sustainable-business/ng-interactive/2014/nov/10/palm-oil-rainforest-cupboard-interactive) - The Guardian, 2014
 ###### Student Work:
