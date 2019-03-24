@@ -1,5 +1,5 @@
 ##### Monday April 1
-###### In Class:
+* Intro to Programming w/ p5.js
 
 
 ***
