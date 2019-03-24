@@ -1,5 +1,5 @@
 ##### Monday March 25
-* Discuss Snow day make up
+* Discuss Snow day make up class
 * Discuss Whitney Visit + Readings
 * Critique Net Art Projects
 * Intro to JavaScript
