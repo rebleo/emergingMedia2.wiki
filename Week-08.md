@@ -22,6 +22,7 @@
 * [Eloquent JavaScript](http://eloquentjavascript.net/)
 * [JS Books](https://jsbooks.revolunet.com/)
 * [Code Academy](https://www.codecademy.com/)
+* [Coding Rainbow](https://www.youtube.com/user/shiffman) - Dan Shiffman of Processing Foundation
 
 ###### Interactive Stories:
 * [American Elect](https://www.theguardian.com/world/interactive/2012/nov/06/america-elect-graphic-novel) - The Guardian, 2012
