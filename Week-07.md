@@ -16,3 +16,5 @@ Amanda - [Whitney response](https://www.amandacmadden.com/amandas-blog/)
 Jordan - [Response to exhibitions](https://ihavetotellyouthis.wordpress.com/2019/03/23/instructions-and-programs-rules-codes-choreographies-figures/)
 
 Dongni - [Response to the exhibition](https://dongniyang.home.blog/2019/03/24/programmed-rules-codes-and-choreographies-in-art-1965-2018/)
+
+G-man - [Whitney Exhibition Response](https://gmanlive.wordpress.com/2019/03/23/cheng-baby/)
