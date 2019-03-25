@@ -65,3 +65,5 @@ Dongni- [Week6/7 It works on my computer but it doesn't work properly after uplo
 Eddy - [Week 6/7 Net Art](http://ima.hunter.cuny.edu/~kijowskie/netart.html)
 
 G-man - [Net Art Project](http://ima.hunter.cuny.edu/~dolang/wk8website/)
+
+Alina - [Net Art](http://ima.hunter.cuny.edu/~mogollona/EM2/Assign4/index2.html)
