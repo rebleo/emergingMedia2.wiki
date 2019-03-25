@@ -14,6 +14,7 @@
 ***
 
 ##### Resources:
+* [Class Notes](https://github.com/rebleo/emergingMedia2/blob/master/week08/week08.pdf)
 * [Mozilla Developer Network - Intro to JS](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Introduction)
   * [Event Reference](https://developer.mozilla.org/en-US/docs/Web/Events)
   * [JS Objects](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects)
@@ -52,8 +53,8 @@
   * [Coding Rainbow Chapter 1.6](https://www.youtube.com/watch?v=xJcrPJuem5Q&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA&index=6) - 6 min
 * Do:
   * Create a [p5.js web editor](https://editor.p5js.org/) account. 
-  * Choose a work of art you admire. Using the p5 web editor - recreate the work using geometric primitives, color, bezier curves and other p5.js functions from the [p5 online reference](https://p5js.org/reference/). When you are done post a link to your sketch here. 
-  * Basic JavaScript application: Combine text, image (still or video), audio and input form to create a CSS styled page that allows the user to interact or processes their input data. Sample code here. 
+  * Choose a work of art you admire. Using the p5 web editor - recreate the work using geometric primitives, color, bezier curves and other p5.js functions from the [p5 online reference](https://p5js.org/reference/). When you are done post a link to your sketch [here](https://github.com/rebleo/emergingMedia2/wiki/Week-09#student-work). 
+  * Basic JavaScript application: Combine text, image (still or video), audio and input form to create a CSS styled page that allows the user to interact or processes their input data. [Sample code here]. When you are done post a link to your sketch [here](https://github.com/rebleo/emergingMedia2/wiki/Week-09#student-work). (https://github.com/rebleo/emergingMedia2/tree/master/week08/code).
 ###### Student Work:
 
 Jihye - [Week 7 net art](http://ima.hunter.cuny.edu/~ahnj/week07.html)
