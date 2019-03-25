@@ -24,3 +24,5 @@ Jihye - [Whitney response](http://em2.ahnjihye.com/2019/03/24/week-7-whitney-res
 Johnsy - [Whitney response](https://sejohnsy.blog/2019/03/24/64/)
 
 Katie - [Whitney](https://docudreams.blog/2019/03/24/week-7-whitney-exhibit/)
+
+Eddy - [Exhbition Response](https://emergingmedia2lilylake.wordpress.com/2019/03/25/field-trip/)
