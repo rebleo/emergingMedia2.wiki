@@ -53,7 +53,7 @@
 * Do:
   * Create a [p5.js web editor](https://editor.p5js.org/) account. 
   * Choose a work of art you admire. Using the p5 web editor - recreate the work using geometric primitives, color, bezier curves and other p5.js functions from the [p5 online reference](https://p5js.org/reference/). When you are done post a link to your sketch here. 
-  * Basic JavaScript application: Combine text, image (still or video), audio and input form to create a CSS styled page that allows the user to interact or processes their input data. 
+  * Basic JavaScript application: Combine text, image (still or video), audio and input form to create a CSS styled page that allows the user to interact or processes their input data. Sample code here. 
 ###### Student Work:
 
 Jihye - [Week 7 net art](http://ima.hunter.cuny.edu/~ahnj/week07.html)
