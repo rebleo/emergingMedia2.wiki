@@ -1,5 +1,6 @@
 ##### Monday April 1
-* Intro to Programming w/ p5.js
+* JS Libraries
+* Programming w/ p5.js
 
 
 ***
