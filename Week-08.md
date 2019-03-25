@@ -63,3 +63,5 @@ Johnsy - [W6/7](http://ima.hunter.cuny.edu/~sarahj/em2/week6/week6.html)
 Dongni- [Week6/7 It works on my computer but it doesn't work properly after uploading to the server](http://ima.hunter.cuny.edu/~yangd/netart/net_1.html)
 
 Eddy - [Week 6/7 Net Art](http://ima.hunter.cuny.edu/~kijowskie/netart.html)
+
+G-man - [Net Art Project](http://ima.hunter.cuny.edu/~dolang/wk8website/)
