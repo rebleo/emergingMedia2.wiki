@@ -67,3 +67,5 @@ Eddy - [Week 6/7 Net Art](http://ima.hunter.cuny.edu/~kijowskie/netart.html)
 G-man - [Net Art Project](http://ima.hunter.cuny.edu/~dolang/wk8website/)
 
 Alina - [Net Art](http://ima.hunter.cuny.edu/~mogollona/EM2/Assign4/index2.html)
+
+Jordan - [Net Art](http://ima.hunter.cuny.edu/~lordj/displaysettings/index.html), same as on Week 7 page
