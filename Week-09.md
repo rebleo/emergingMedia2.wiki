@@ -11,3 +11,5 @@
 
 ###### Student Work:
 * Rebecca Example - [MyGreatJSSite]() + [MyGreatP5Sketch]()
+* Jordan - [After Charolotte Posenske, _Series D Vierkantrohre (Square Tubes)_, 1967
+Configured by the staff of Artists Space, 2010](https://editor.p5js.org/jrd.lord/sketches/N2SLyeZ_-) + [Reference Photo](http://s3.amazonaws.com/asmedia/57d1215edd94b1d11d664c3a450c0149/posenenske_shoot4_web_8435sm.jpg)
