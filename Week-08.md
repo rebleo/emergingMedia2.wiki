@@ -72,3 +72,5 @@ Alina - [Net Art](http://ima.hunter.cuny.edu/~mogollona/EM2/Assign4/index2.html)
 Jordan - [Net Art](http://ima.hunter.cuny.edu/~lordj/displaysettings/index.html), same as on Week 7 page
 
 Amanda - [dream machine v2](http://ima.hunter.cuny.edu/~maddena/em2/dreammachine2/index.html)
+
+Katie - [Date or no date? v2](http://ima.hunter.cuny.edu/~katied/em2/appdirectory/appindex2.html)
