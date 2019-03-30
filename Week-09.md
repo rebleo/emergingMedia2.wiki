@@ -18,4 +18,4 @@ Configured by the staff of Artists Space, 2010](https://editor.p5js.org/jrd.lord
 
 * Jihye - Sol Lewitt: Six Geometric Figures [Sketch](https://editor.p5js.org/ahnjiji@gmail.com/sketches/RqJJe2FTR) & [Present + Original](http://ima.hunter.cuny.edu/~ahnj/week08-p5js.html)
 
-*Katie - [Sketch](https://editor.p5js.org/kadoyle23/present/6wNQnMFoX) + [Description/Background](https://docudreams.blog/2019/03/30/week-8-artwork-recreation/)
+* Katie - [Sketch](https://editor.p5js.org/kadoyle23/present/6wNQnMFoX) + [Description/Background](https://docudreams.blog/2019/03/30/week-8-artwork-recreation/)
