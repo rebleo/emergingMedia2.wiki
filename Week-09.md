@@ -24,4 +24,4 @@ Configured by the staff of Artists Space, 2010](https://editor.p5js.org/jrd.lord
 
 * Amanda - [Sketch](https://editor.p5js.org/amadden/full/ihnvqQogP) based on [Lake George Reflection by Georgia O'Keefe (1921-1922)](http://www.artmarketmonitor.com/wp-content/uploads/2016/04/OKeeffe_Lake-George-Reflection.jpg)
 
-* Scarlett - [Sketch](https://editor.p5js.org/ScarlettL/sketches/EfeHNb9qf)[original artwork] (https://www.1stdibs.com/art/prints-works-on-paper/abstract-prints-works-on-paper/damien-hirst-ethidium-bromide-aqueous-solution/id-a_2398823/?gclid=EAIaIQobChMI2POoqvqs4QIVA0OGCh2ZyQ0SEAQYASABEgJZS_D_BwE&gclsrc=aw.ds)
+* Scarlett - [Sketch](https://editor.p5js.org/ScarlettL/sketches/EfeHNb9qf) [original artwork] (https://www.1stdibs.com/art/prints-works-on-paper/abstract-prints-works-on-paper/damien-hirst-ethidium-bromide-aqueous-solution/id-a_2398823/?gclid=EAIaIQobChMI2POoqvqs4QIVA0OGCh2ZyQ0SEAQYASABEgJZS_D_BwE&gclsrc=aw.ds)
