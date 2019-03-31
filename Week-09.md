@@ -2,8 +2,10 @@
 * Critique Remaining Net Art Pieces: Sara, Katie, Johnsey, Amanda, 
 * Look at + Discuss JS HW
 * Discuss Web 2.0 Reading
-* JS Libraries
-* Programming w/ p5.js
+* Working w/ JS Libraries
+  * Programming w/ p5.js
+
+
 
 
 ***
