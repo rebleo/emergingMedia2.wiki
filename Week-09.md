@@ -20,4 +20,4 @@ Configured by the staff of Artists Space, 2010](https://editor.p5js.org/jrd.lord
 
 * Katie - [Sketch](https://editor.p5js.org/kadoyle23/present/6wNQnMFoX) + [Description/Background](https://docudreams.blog/2019/03/30/week-8-artwork-recreation/)
 
-*Johnsy - [Sketch](https://editor.p5js.org/sejohns/full/Gy4Eq4JmJ) + [Original](http://www.tanyabonakdargallery.com/exhibitions/sarah-sze_2/2)
+* Johnsy - [Sketch](https://editor.p5js.org/sejohns/full/Gy4Eq4JmJ) + [Original](http://www.tanyabonakdargallery.com/exhibitions/sarah-sze_2/2)
