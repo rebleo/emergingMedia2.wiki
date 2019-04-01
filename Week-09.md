@@ -35,7 +35,7 @@
   * [saveCanvas()](https://p5js.org/reference/#/p5/saveCanvas)
 * [JQuery](https://jquery.com/)
 ###### Assignment:
-* Read - [Sleeping Through a Revolution](https://medium.com/aspen-ideas/sleeping-through-a-revolution-8c4b147463e5
+* Read - [Sleeping Through a Revolution](https://medium.com/aspen-ideas/sleeping-through-a-revolution-8c4b147463e5)
 * Read - [tbd]()
 * Blog - one to three paragraphs on the reading
 * Code - Make your sketch from last week interactive. 
