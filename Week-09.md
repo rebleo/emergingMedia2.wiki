@@ -39,7 +39,7 @@
 
 ###### Student Work:
 * Jordan - [After Charolotte Posenenske, _Series D Vierkantrohre (Square Tubes)_, 1967
-Configured by the staff of Artists Space, 2010](https://editor.p5js.org/jrd.lord/sketches/N2SLyeZ_-) + [Full Screen Link](https://editor.p5js.org/jrd.lord/full/N2SLyeZ_-) + [Reference Photo](http://s3.amazonaws.com/asmedia/57d1215edd94b1d11d664c3a450c0149/posenenske_shoot4_web_8435sm.jpg)
+Configured by the staff of Artists Space, 2010](https://editor.p5js.org/jrd.lord/sketches/N2SLyeZ_-) + [Full Screen Link](https://editor.p5js.org/jrd.lord/full/N2SLyeZ_-) + [Reference Photo](http://s3.amazonaws.com/asmedia/57d1215edd94b1d11d664c3a450c0149/posenenske_shoot4_web_8435sm.jpg) + [Body-Mind Mirror](http://ima.hunter.cuny.edu/~lordj/bodymindmirror/index.html)
 
 * G-man - [State of the Union by Hans Haacke: EDIT version](https://editor.p5js.org/G-man/sketches/Rwb7vwiI8) and [PRESENT version.](https://editor.p5js.org/G-man/present/Rwb7vwiI8) Picture of [original Haacke piece](https://www.dropbox.com/s/xc2bh6242uwquq3/HH_state%20of%20the%20union.jpg?dl=0). And my javascript page -the video camera prompt doesn't work on Hunter's server [Continuous Selfie JS style](http://ima.hunter.cuny.edu/~dolang/wk9website/)
 
