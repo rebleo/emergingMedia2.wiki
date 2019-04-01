@@ -40,6 +40,7 @@ Configured by the staff of Artists Space, 2010](https://editor.p5js.org/jrd.lord
 * Johnsy - [Sketch](https://editor.p5js.org/sejohns/full/Gy4Eq4JmJ) + [Original](http://www.tanyabonakdargallery.com/exhibitions/sarah-sze_2/2)
 
 * Amanda - [Sketch](https://editor.p5js.org/amadden/full/ihnvqQogP) based on [Lake George Reflection by Georgia O'Keefe (1921-1922)](http://www.artmarketmonitor.com/wp-content/uploads/2016/04/OKeeffe_Lake-George-Reflection.jpg)
+JS Site: [Dream Generator](http://ima.hunter.cuny.edu/~maddena/em2/jstest/index.html)
 
 * Scarlett - [Sketch](https://editor.p5js.org/ScarlettL/sketches/EfeHNb9qf) 
 and [original artwork](https://www.1stdibs.com/art/prints-works-on-paper/abstract-prints-works-on-paper/damien-hirst-ethidium-bromide-aqueous-solution/id-a_2398823/?gclid=EAIaIQobChMI2POoqvqs4QIVA0OGCh2ZyQ0SEAQYASABEgJZS_D_BwE&gclsrc=aw.ds)
