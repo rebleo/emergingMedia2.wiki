@@ -3,13 +3,24 @@
 * Look at + Discuss JS HW
 * Discuss Web 2.0 Reading
 * Working w/ JS Libraries
-  * Programming w/ p5.js
+  * Web Programming w/ p5.js
+  * Variables, Arrays, Random(), loadImage()
 
 
 ***
 ##### Resources:
-* [Getting Started w/ p5.js](https://p5js.org/get-started/)
 * [p5.js Reference](https://p5js.org/reference/)
+  * [Getting Started w/ p5.js](https://p5js.org/get-started/)
+  * [setup()](https://p5js.org/reference/#/p5/setup)
+  * [draw()](https://p5js.org/reference/#/p5/draw)
+  * [frameCount()](https://p5js.org/reference/#/p5/frameCount)
+  * [Console.log()](https://developer.mozilla.org/en-US/docs/Web/API/Console/log)
+  * [mousePressed()](https://p5js.org/reference/#/p5/mousePressed)
+  * [mouseX()](https://p5js.org/reference/#/p5/mouseX) + [mouseY()](https://p5js.org/reference/#/p5/mouseY)
+  * [keypressed()](https://p5js.org/reference/#/p5/keyPressed)
+  * [random()](https://p5js.org/reference/#/p5/random)
+  * [rotate()](https://p5js.org/reference/#/p5/rotate)
+  * [map()](https://p5js.org/reference/#/p5/map)
 * [JQuery](https://jquery.com/)
 ###### Assignment:
   * 
