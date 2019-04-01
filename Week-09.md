@@ -9,7 +9,11 @@
 
 ***
 ##### Resources:
-* [Coding Train Chapter 2](https://www.youtube.com/watch?v=RnS0YNuLfQQ)
+* [Coding Train Chapter 2.1 - Variables 1](https://www.youtube.com/watch?v=RnS0YNuLfQQ)
+* [Coding Train Chapter 2.2 - Variables 2](https://www.youtube.com/watch?v=Bn_B3T_Vbxs&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
+* [Coding Train Chapter 2.3 - Objects](https://www.youtube.com/watch?v=-e5h4IGKZRY&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
+* [Coding Train Chapter 2.5 - map()](https://www.youtube.com/watch?v=nicMAoW6u1g&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
+* [Coding Train Chapter 2.6 - random()](https://www.youtube.com/watch?v=nfmV2kuQKwA&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
 * [p5.js Reference](https://p5js.org/reference/)
   * [Getting Started w/ p5.js](https://p5js.org/get-started/)
   * [setup()](https://p5js.org/reference/#/p5/setup)
