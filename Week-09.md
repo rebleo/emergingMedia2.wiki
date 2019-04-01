@@ -5,7 +5,7 @@
 * Art + Interaction
 * Working w/ JS Libraries
   * Web Programming w/ p5.js
-  * Variables, Arrays, Random(), loadImage()
+  * Variables, Arrays, for Loops, random(), loadImage()
 
 ***
 ##### Resources:
