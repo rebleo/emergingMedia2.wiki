@@ -47,7 +47,7 @@ Configured by the staff of Artists Space, 2010](https://editor.p5js.org/jrd.lord
 
 * Katie - [Sketch](https://editor.p5js.org/kadoyle23/present/6wNQnMFoX) + [Description/Background](https://docudreams.blog/2019/03/30/week-8-artwork-recreation/)
 
-* Johnsy - [Sketch](https://editor.p5js.org/sejohns/full/Gy4Eq4JmJ) + [Original](http://www.tanyabonakdargallery.com/exhibitions/sarah-sze_2/2)
+* Johnsy - [Sketch](https://editor.p5js.org/sejohns/full/Gy4Eq4JmJ) + [Original](http://www.tanyabonakdargallery.com/exhibitions/sarah-sze_2/2) + [Breakfast JS View-Toggle](http://ima.hunter.cuny.edu/~sarahj/em2/week8/week8.html)
 
 * Amanda - [Sketch](https://editor.p5js.org/amadden/full/ihnvqQogP) based on [Lake George Reflection by Georgia O'Keefe (1921-1922)](http://www.artmarketmonitor.com/wp-content/uploads/2016/04/OKeeffe_Lake-George-Reflection.jpg)
 JS Site: [Dream Generator](http://ima.hunter.cuny.edu/~maddena/em2/jstest/index.html)
