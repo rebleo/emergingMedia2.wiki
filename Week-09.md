@@ -6,8 +6,6 @@
   * Programming w/ p5.js
 
 
-
-
 ***
 ##### Resources:
 * [Getting Started w/ p5.js](https://p5js.org/get-started/)
