@@ -1,7 +1,8 @@
 ##### Monday April 1
 * Critique Remaining Net Art Pieces: Sara, Katie, Johnsey, Amanda, 
 * Look at + Discuss JS HW
-* Discuss Web 2.0 Reading
+* Discuss Web 2.0
+* Art + Interaction
 * Working w/ JS Libraries
   * Web Programming w/ p5.js
   * Variables, Arrays, Random(), loadImage()
