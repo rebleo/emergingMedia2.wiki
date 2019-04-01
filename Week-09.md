@@ -36,9 +36,11 @@
 * [JQuery](https://jquery.com/)
 ###### Assignment:
 * Read - [Sleeping Through a Revolution](https://medium.com/aspen-ideas/sleeping-through-a-revolution-8c4b147463e5)
-* Read - [tbd]()
+* In preparation for our visitor next week:
+  * Read - [Maintenance + Care](https://placesjournal.org/article/maintenance-and-care/?cn-reloaded=1) + [Why Amazon's Data Centers are Hidden in Spy Country](https://www.theatlantic.com/technology/archive/2016/01/amazon-web-services-data-center/423147/)
 * Blog - one to three paragraphs on the reading
-* Code - Make your sketch from last week interactive. 
+* Code - Make your p5 sketch from last week interactive. 
+* Start thinking about your final project
 
 ###### Student Work:
 * Jordan - [After Charlotte Posenenske, _Series D Vierkantrohre (Square Tubes)_, 1967
