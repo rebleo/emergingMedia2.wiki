@@ -54,7 +54,7 @@ JS Site: [Dream Generator](http://ima.hunter.cuny.edu/~maddena/em2/jstest/index.
 
 * Scarlett - [Sketch](https://editor.p5js.org/ScarlettL/sketches/EfeHNb9qf) 
 and [original artwork](https://www.1stdibs.com/art/prints-works-on-paper/abstract-prints-works-on-paper/damien-hirst-ethidium-bromide-aqueous-solution/id-a_2398823/?gclid=EAIaIQobChMI2POoqvqs4QIVA0OGCh2ZyQ0SEAQYASABEgJZS_D_BwE&gclsrc=aw.ds) 
-javascript[http://ima.hunter.cuny.edu/~lingwoods/codeforrebeccasclass/circlecolor.html]
+javascript(http://ima.hunter.cuny.edu/~lingwoods/codeforrebeccasclass/circlecolor.html)
 
 * Dongni - [Sketch](https://editor.p5js.org/dongniyang/full/bXOOlIZ7P) and Josef Albers[Original](https://www.rit.edu/science/sites/rit.edu.science/files/Albers.jpg)
 
