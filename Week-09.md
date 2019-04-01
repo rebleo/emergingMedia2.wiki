@@ -16,9 +16,11 @@
   * [draw()](https://p5js.org/reference/#/p5/draw)
   * [frameCount()](https://p5js.org/reference/#/p5/frameCount)
   * [Console.log()](https://developer.mozilla.org/en-US/docs/Web/API/Console/log)
+* p5.js Interaction Functions:
   * [mousePressed()](https://p5js.org/reference/#/p5/mousePressed)
   * [mouseX()](https://p5js.org/reference/#/p5/mouseX) + [mouseY()](https://p5js.org/reference/#/p5/mouseY)
   * [keypressed()](https://p5js.org/reference/#/p5/keyPressed)
+* common p5.js functions:  
   * [random()](https://p5js.org/reference/#/p5/random)
   * [rotate()](https://p5js.org/reference/#/p5/rotate)
   * [map()](https://p5js.org/reference/#/p5/map)
