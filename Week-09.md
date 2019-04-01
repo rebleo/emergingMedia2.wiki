@@ -10,6 +10,7 @@
 
 ***
 ##### Resources:
+* [Getting Started w/ p5.js](https://p5js.org/get-started/)
 * [JQuery](https://jquery.com/)
 ###### Assignment:
   * 
