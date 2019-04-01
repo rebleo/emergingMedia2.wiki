@@ -24,6 +24,11 @@
   * [random()](https://p5js.org/reference/#/p5/random)
   * [rotate()](https://p5js.org/reference/#/p5/rotate)
   * [map()](https://p5js.org/reference/#/p5/map)
+* p5.js imaging functions:
+  * [preload()](https://p5js.org/reference/#/p5/preload)
+  * [loadImage()](https://p5js.org/reference/#/p5/loadImage)
+  * [image()](https://p5js.org/reference/#/p5/image)
+  * [saveCanvas()](https://p5js.org/reference/#/p5/saveCanvas)
 * [JQuery](https://jquery.com/)
 ###### Assignment:
   * 
