@@ -7,9 +7,9 @@
   * Web Programming w/ p5.js
   * Variables, Arrays, Random(), loadImage()
 
-
 ***
 ##### Resources:
+* [Coding Train Chapter 2](https://www.youtube.com/watch?v=RnS0YNuLfQQ)
 * [p5.js Reference](https://p5js.org/reference/)
   * [Getting Started w/ p5.js](https://p5js.org/get-started/)
   * [setup()](https://p5js.org/reference/#/p5/setup)
