@@ -39,7 +39,7 @@
 * In preparation for our visitor next week:
   * Read - [Maintenance + Care](https://placesjournal.org/article/maintenance-and-care/?cn-reloaded=1) + [Why Amazon's Data Centers are Hidden in Spy Country](https://www.theatlantic.com/technology/archive/2016/01/amazon-web-services-data-center/423147/)
 * Blog - one to three paragraphs on the reading
-* Code - Make your p5 sketch from last week interactive. 
+* Code - Make your p5 sketch from last week interactive OR using CSS + JavaScript create an interactive work.
 * Start thinking about your final project
 
 ###### Student Work:
