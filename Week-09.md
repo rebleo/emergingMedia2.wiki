@@ -56,3 +56,5 @@ JS Site: [Dream Generator](http://ima.hunter.cuny.edu/~maddena/em2/jstest/index.
 and [original artwork](https://www.1stdibs.com/art/prints-works-on-paper/abstract-prints-works-on-paper/damien-hirst-ethidium-bromide-aqueous-solution/id-a_2398823/?gclid=EAIaIQobChMI2POoqvqs4QIVA0OGCh2ZyQ0SEAQYASABEgJZS_D_BwE&gclsrc=aw.ds)
 
 * Dongni - [Sketch](https://editor.p5js.org/dongniyang/full/bXOOlIZ7P) and Josef Albers[Original](https://www.rit.edu/science/sites/rit.edu.science/files/Albers.jpg)
+
+* Eddy - [Sketch](https://editor.p5js.org/lilylake1/full/7SDLjE6HJ) and [Original](https://onartandaesthetics.files.wordpress.com/2016/03/destijl2.jpg)
