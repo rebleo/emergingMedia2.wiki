@@ -65,4 +65,4 @@ and [javascript site](http://ima.hunter.cuny.edu/~lingwoods/codeforrebeccasclass
 
 * Eddy - [Sketch](https://editor.p5js.org/lilylake1/full/7SDLjE6HJ) and [Original](https://onartandaesthetics.files.wordpress.com/2016/03/destijl2.jpg) and [trial](https://editor.p5js.org/lilylake1/full/IjxUuCDwd) with [original](https://www.art.com/products/p48189092390-sa-i10792468/hilma-af-klint-altarpieces-group-x-no-1-1915.htm?RFID=217825&ProductTarget=84683836882&utm_medium=cpc&utm_source=google&utm_campaign=PLA&gclid=Cj0KCQjw7YblBRDFARIsAKkK-dIzqJRLtD3QczuVo6877lAoKzyztE2JSMXKKlZwcQSEy4tDhe55MpQaAjIbEALw_wcB&gclsrc=aw.ds)
 
-*  Alina - [Sketch](https://editor.p5js.org/alinammv/sketches/StdiOISDr) and [Caprice in February](https://www.gettyimages.com/detail/news-photo/caprice-in-february-by-paul-klee-news-photo/640267565)
+*  Alina - [Sketch](https://editor.p5js.org/alinammv/sketches/StdiOISDr) and [original 'Caprice in February'](https://www.gettyimages.com/detail/news-photo/caprice-in-february-by-paul-klee-news-photo/640267565) and [JS website](http://ima.hunter.cuny.edu/~mogollona/EM2/Assign5/index.html)
