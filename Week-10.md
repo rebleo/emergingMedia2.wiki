@@ -16,4 +16,4 @@
 
 * Jihye - [Interactive Sol LeWitt](https://editor.p5js.org/ahnjiji@gmail.com/present/TtaMh3RiI)
 
-Katie -[reading](http://docudreams.blog/2019/04/06/week-10-reading/)
+* Katie -[reading](http://docudreams.blog/2019/04/06/week-10-reading/)
