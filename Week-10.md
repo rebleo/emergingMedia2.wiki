@@ -1,4 +1,4 @@
-##### Monday April 8
+``##### Monday April 8
 * Special Guest Jasmine Soltani Talks to us about Tech + the Environment
 * programming w/ p5.js
   * Objects, loadJSON
@@ -15,3 +15,5 @@
 * G-man - [Interactive Hans Haacke: State of the Union: present version](https://editor.p5js.org/G-man/present/Mm1369xj5) * [edit version](https://editor.p5js.org/G-man/sketches/Mm1369xj5) * [Blog](https://gmanlive.wordpress.com/2019/04/06/burrington-mattern-taplin/)
 
 * Jihye - [Interactive Sol LeWitt](https://editor.p5js.org/ahnjiji@gmail.com/present/TtaMh3RiI)
+
+Katie -[reading](http://docudreams.blog/2019/04/06/week-10-reading/)
