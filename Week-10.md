@@ -10,7 +10,7 @@
   * 
 
 ###### Student Work:
-* Jordan - [Interactive Charlotte Posenenske](http://ima.hunter.cuny.edu/~lordj/charlotte/index.html)
+* Jordan - [Interactive Charlotte Posenenske](http://ima.hunter.cuny.edu/~lordj/charlotte/index.html) + [Cure, Restoration, and Maintenance](https://ihavetotellyouthis.wordpress.com/2019/04/07/cure-restoration-and-maintenance/)
 
 * G-man - [Interactive Hans Haacke: State of the Union: present version](https://editor.p5js.org/G-man/present/Mm1369xj5) * [edit version](https://editor.p5js.org/G-man/sketches/Mm1369xj5) * [Blog](https://gmanlive.wordpress.com/2019/04/06/burrington-mattern-taplin/)
 
