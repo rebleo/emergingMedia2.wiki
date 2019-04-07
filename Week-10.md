@@ -18,7 +18,7 @@
 
 * Jihye - [Interactive Sol LeWitt](https://editor.p5js.org/ahnjiji@gmail.com/present/TtaMh3RiI)
 
-* Amanda - [reading response](https://www.amandacmadden.com/amandas-blog/)
+* Amanda - [reading response](https://www.amandacmadden.com/amandas-blog/) + [interactive O'Keefe](https://editor.p5js.org/amadden/full/TXIi7DvV6)
 
 * Katie -[reading](http://docudreams.blog/2019/04/06/week-10-reading/)
 
