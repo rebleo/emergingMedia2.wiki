@@ -4,7 +4,6 @@
 * Special Guest Jasmine Soltani Talks to us about Manifest Energy
 * programming w/ p5.js
   * Objects, loadJSON
-* Intro to Final Project
 
 ***
 ##### Resources:
