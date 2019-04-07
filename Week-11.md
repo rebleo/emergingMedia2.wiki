@@ -1,6 +1,5 @@
 ##### Monday April 15
-###### In Class:
-
+* Art + Interaction
 
 ***
 ##### Resources:
