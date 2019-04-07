@@ -1,5 +1,7 @@
-``##### Monday April 8
-* Special Guest Jasmine Soltani Talks to us about Tech + the Environment
+##### Monday April 8
+* Critique Remaining Net Art Pieces: Sara, Katie, Johnsey, Amanda
+* Look at last week's hw + anything else you want feed back on
+* Special Guest Jasmine Soltani Talks to us about Manifest Energy
 * programming w/ p5.js
   * Objects, loadJSON
 * Intro to Final Project
