@@ -19,3 +19,5 @@
 * Amanda - [reading response](https://www.amandacmadden.com/amandas-blog/)
 
 * Katie -[reading](http://docudreams.blog/2019/04/06/week-10-reading/)
+
+* Alina - [Interactive](http://ima.hunter.cuny.edu/~mogollona/EM2/Assign6/index.html) and [reading](https://media196.com/2019/04/07/sleeping-through-a-revolution/)
