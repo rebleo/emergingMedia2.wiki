@@ -73,4 +73,4 @@ Jordan - [Net Art](http://ima.hunter.cuny.edu/~lordj/displaysettings/index.html)
 
 Amanda - [dream machine v2](http://ima.hunter.cuny.edu/~maddena/em2/dreammachine2/index.html)
 
-Katie - [Date or no date? v2](http://ima.hunter.cuny.edu/~katied/em2/appdirectory/appindex2.html)
+Katie - [Date or no date? v2](http://ima.hunter.cuny.edu/~katied/em2/appdirectory/appindex3.html)
