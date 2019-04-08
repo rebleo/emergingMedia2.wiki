@@ -1,12 +1,11 @@
 ##### Monday April 8
 * Critique Remaining Net Art Pieces: Sara, Katie, Johnsey, Amanda
 * Look at Interactive P5 sketchs + Native JS sketches
-* Working w/ JS Libraries
-  * Web Programming w/ p5.js + how to access class code via github
-  * Variables, Arrays, for Loops, random(), loadImage()
-  * Objects, loadJSON
+* Web Programming w/ the p5.js outside the web editor + how to access class code via github
+* Programming concepts: [Variables](https://developer.mozilla.org/en-US/docs/Glossary/Variable), [Arrays](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array), [for Loops](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration), [Objects](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object),
+* Programming w/ p5.js functions: [random()](https://p5js.org/reference/#/p5/random), [loadImage()](https://p5js.org/reference/#/p5/loadImage), [loadJSON](https://p5js.org/reference/#/p5/loadJSON)
 * Special Guest Jasmine Soltani Talks to us about Manifest Energy
-* Discuss readings + blog posts + other fun things that come up
+* Q+A + Discuss readings + blog posts
 
 ***
 ##### Resources:
