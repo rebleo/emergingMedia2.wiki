@@ -34,7 +34,7 @@
 
 * Amanda - [reading response](https://www.amandacmadden.com/amandas-blog/) + [interactive O'Keefe](https://editor.p5js.org/amadden/full/TXIi7DvV6)
 
-* Katie -[reading](http://docudreams.blog/2019/04/06/week-10-reading/)
+* Katie -[reading](http://docudreams.blog/2019/04/06/week-10-reading/) + [interactive sketch}(https://editor.p5js.org/kadoyle23/sketches/FpGeG_31s) + [interactive presentation](https://editor.p5js.org/kadoyle23/present/FpGeG_31s)
 
 * Alina - [Interactive](http://ima.hunter.cuny.edu/~mogollona/EM2/Assign6/index.html) and [reading](https://media196.com/2019/04/07/sleeping-through-a-revolution/)
 
