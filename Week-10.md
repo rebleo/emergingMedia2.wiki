@@ -2,7 +2,7 @@
 * Critique Remaining Net Art Pieces: Sara, Katie, Johnsey, Amanda
 * Look at Interactive P5 sketchs + Native JS sketches
 * Working w/ JS Libraries
-  * Web Programming w/ p5.js
+  * Web Programming w/ p5.js + how to access class code via github
   * Variables, Arrays, for Loops, random(), loadImage()
   * Objects, loadJSON
 * Special Guest Jasmine Soltani Talks to us about Manifest Energy
