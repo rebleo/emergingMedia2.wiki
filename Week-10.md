@@ -18,7 +18,8 @@
   * [Chapter 4.2 - Nested loops](https://www.youtube.com/watch?v=1c1_TMdf8b8&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
   * [Chapter 5.1 - Functions](https://www.youtube.com/watch?v=wRHAitGzBrg&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
 ###### Assignment:
-  * 
+* Begin thinking about what you what to make for your final project. And technologies you would like to research + work with. 
+* Read: [Protocol Chapter 7 - Internet Art](http://oldobjectsnewideas.com/_reading/protocol7.pdf) - Alexander Galloway, 2004
 
 ###### Student Work:
 * Jordan - [Interactive Charlotte Posenenske](http://ima.hunter.cuny.edu/~lordj/charlotte/index.html) + [Cure, Restoration, and Maintenance](https://ihavetotellyouthis.wordpress.com/2019/04/07/cure-restoration-and-maintenance/)
