@@ -44,9 +44,9 @@
 * [getElementById](https://developer.mozilla.org/en-US/docs/Web/API/Document/getElementById)
 * [addEventListener](https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener)
 ###### Assignment:
-* Either continue w/ p5.js or using HTML, CSS + native JavaScript - create another interactive net art piece + host it on yr server. You can iterate on your last idea or come up with a new one. Think of these as sketches or painting studies or photographs in the same project - not identical nor yr great masterpiece but related in aesthetic, considering the form of the technology. 
+* Either continue w/ p5.js or using HTML, CSS + native JavaScript - create another interactive net art piece + host it on yr server. You can iterate on your last idea or come up with a new one. Think of these as sketches or painting studies or photographs in the same project - not identical nor yr great masterpiece but related in aesthetic, considering the form of the technology. [Post to the wiki](https://github.com/rebleo/emergingMedia2/wiki/Week-11#student-work)
 * Read: [Protocol Chapter 7 - Internet Art](http://oldobjectsnewideas.com/_reading/protocol7.pdf) - Alexander Galloway, 2004
-* Blog: Respond to the reading. Think about how or in which ways you currently are or would like to start involving computational and/or web-based tools into your creative practice. This can be completely aspirational + involving technologies we're learning in the class, or just any you've heard of but have no idea how they work.  And - again beyond a portfolio site - beyond ideas of branding + networking. 
+* [Blog](https://github.com/rebleo/emergingMedia2/wiki/Week-11#student-work): Respond to the reading. Think about how or in which ways you currently are or would like to start involving computational and/or web-based tools into your creative practice. This can be completely aspirational + involving technologies we're learning in the class, or just any you've heard of but have no idea how they work.  And - again beyond a portfolio site - beyond ideas of branding + networking. 
 * Begin thinking about what you what to make for your final project. And technologies you would like to research + work with. 
 
 ***
