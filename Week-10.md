@@ -49,7 +49,7 @@
 * Blog: Respond to the reading. Think about how or in which ways you currently are or would like to start involving computational and/or web-based tools into your creative practice. This can be completely aspirational + involving technologies we're learning in the class, or just any you've heard of but have no idea how they work.  And - again beyond a portfolio site - beyond ideas of branding + networking. 
 * Begin thinking about what you what to make for your final project. And technologies you would like to research + work with. 
 
-
+***
 ###### Student Work:
 * Jordan - [Interactive Charlotte Posenenske](http://ima.hunter.cuny.edu/~lordj/charlotte/index.html) + [Cure, Restoration, and Maintenance](https://ihavetotellyouthis.wordpress.com/2019/04/07/cure-restoration-and-maintenance/)
 
