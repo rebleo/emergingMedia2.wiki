@@ -18,6 +18,15 @@
   * [Chapter 4.2 - Nested loops](https://www.youtube.com/watch?v=1c1_TMdf8b8&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
   * [Chapter 5.1 - Functions](https://www.youtube.com/watch?v=wRHAitGzBrg&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
 ###### Native JavaScript (which also applies to anything you write in p5.js):
+* [Intro JS Notes](https://github.com/rebleo/intrntWeb_LC/blob/master/week06/week06.pdf)
+* [JS Objects](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects)
+* Variables
+  * [var](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/var)
+  * [let](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/let)
+  * [const](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/const)
+* [Array](https://developer.mozilla.org/en-US/docs/Glossary/array)
+  * [.splice](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/splice?v=example)
+  * [.push](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/push)
 * [JS Data Types + Structures](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures)
   * [Boolean](https://developer.mozilla.org/en-US/docs/Glossary/Boolean)
   * [Number](https://developer.mozilla.org/en-US/docs/Glossary/Number)
