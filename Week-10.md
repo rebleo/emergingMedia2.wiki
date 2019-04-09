@@ -9,7 +9,7 @@
 
 ***
 ##### Resources:
-* Coding Train w/ p5.js
+###### Coding Train w/ p5.js
   * [Chapter 3.1 - Intro to Conditional Statements](https://www.youtube.com/watch?v=1Osb_iGDdjk&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
   * [Chapter 3.2 - Bouncing Ball](https://www.youtube.com/watch?v=LO3Awjn_gyU&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
   * [Chapter 3.3 - Else and Else if, AND and OR](https://www.youtube.com/watch?v=r2S7j54I68c&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
