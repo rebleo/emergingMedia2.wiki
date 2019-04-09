@@ -17,7 +17,23 @@
   * [Chapter 3.5 - While + For Loops](https://www.youtube.com/watch?v=cnRD9o6odjk&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
   * [Chapter 4.2 - Nested loops](https://www.youtube.com/watch?v=1c1_TMdf8b8&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
   * [Chapter 5.1 - Functions](https://www.youtube.com/watch?v=wRHAitGzBrg&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
-
+###### Native JavaScript (which also applies to anything you write in p5.js):
+* [JS Data Types + Structures](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Data_structures)
+  * [Boolean](https://developer.mozilla.org/en-US/docs/Glossary/Boolean)
+  * [Number](https://developer.mozilla.org/en-US/docs/Glossary/Number)
+  * [String](https://developer.mozilla.org/en-US/docs/Glossary/String)
+  * [Symbol](https://developer.mozilla.org/en-US/docs/Glossary/Symbol)
+  * [Null](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/null)
+  * [Undefined](https://developer.mozilla.org/en-US/docs/Glossary/Undefined)
+  * [Nan](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/NaN)
+  * [Math class](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math)
+  * [Infinity](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Infinity)
+* [Truthy](https://developer.mozilla.org/en-US/docs/Glossary/Truthy) + [Falsy](https://developer.mozilla.org/en-US/docs/Glossary/Falsy)
+* [JS Event Reference](https://developer.mozilla.org/en-US/docs/Web/Events)
+* [Query Selector](https://developer.mozilla.org/en-US/docs/Web/API/Document/querySelector)
+* [querySelectorAll](https://developer.mozilla.org/en-US/docs/Web/API/Document/querySelectorall)
+* [getElementById](https://developer.mozilla.org/en-US/docs/Web/API/Document/getElementById)
+* [addEventListener](https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener)
 ###### Assignment:
 * Either continue w/ p5.js or using HTML, CSS + native JavaScript - create another interactive net art piece + host it on yr server. You can iterate on your last idea or come up with a new one. Think of these as sketches or painting studies or photographs in the same project - not identical nor yr great masterpiece but related in aesthetic, considering the form of the technology. 
 * Read: [Protocol Chapter 7 - Internet Art](http://oldobjectsnewideas.com/_reading/protocol7.pdf) - Alexander Galloway, 2004
