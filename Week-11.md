@@ -19,7 +19,7 @@
 ###### Student Work:
 Katie - [reading](http://docudreams.blog/2019/04/11/week-11-reading/)
 
-Alina - [Interactive 2](http://ima.hunter.cuny.edu/~mogollona/EM2/Assign7/index.html)
+Alina - [Interactive 2](http://ima.hunter.cuny.edu/~mogollona/EM2/Assign7/index.html) and [Reading](https://media196.com/2019/04/13/internet-art/)
 
 G-man - [Reading](https://gmanlive.wordpress.com/2019/04/13/galloway/) + [not properly working interactive webpage](http://ima.hunter.cuny.edu/~dolang/wk11website/)
 
