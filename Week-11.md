@@ -26,3 +26,5 @@ G-man - [Reading](https://gmanlive.wordpress.com/2019/04/13/galloway/) + [not pr
 Jordan - [Reading](https://ihavetotellyouthis.wordpress.com/2019/04/14/getting-rid-of-themselves-protocol/)
 
 Amanda - [reading response](https://www.amandacmadden.com/amandas-blog/2019/4/14/galloway)
+
+Jihye - [Interactive 2](http://ima.hunter.cuny.edu/~ahnj/p5js)
