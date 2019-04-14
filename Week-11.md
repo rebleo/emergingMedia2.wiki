@@ -17,7 +17,7 @@
   * 
 
 ###### Student Work:
-Katie - [reading](http://docudreams.blog/2019/04/11/week-11-reading/)
+Katie - [reading](http://docudreams.blog/2019/04/11/week-11-reading/) + [interactive](https://editor.p5js.org/kadoyle23/sketches/h5ysJ57q-)
 
 Alina - [Interactive 2](http://ima.hunter.cuny.edu/~mogollona/EM2/Assign7/index.html) and [Reading](https://media196.com/2019/04/13/internet-art/)
 
