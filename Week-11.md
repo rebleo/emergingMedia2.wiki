@@ -2,8 +2,8 @@
 * Discuss Reading
 * Look at HW
 * Art + Interaction
+* Intro to Data 
 * Programming w/ p5.js functions: [random()](https://p5js.org/reference/#/p5/random), [loadImage()](https://p5js.org/reference/#/p5/loadImage), [loadJSON](https://p5js.org/reference/#/p5/loadJSON)
-* Data Structures, loading JSON
 * Other JavaScript Libraries
 * Intro to Final Project
 
