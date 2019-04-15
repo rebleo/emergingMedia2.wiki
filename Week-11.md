@@ -23,6 +23,7 @@ x9tMWIv9cueOFTFA)
   * [Ch. 6.3 - Constructor Arguments](https://www.youtube.com/watch?v=rHiSsgFRgx4)
   * [Ch. 10.2 - working w/ JSON](https://www.youtube.com/watch?v=_NFkzw6oFtQ)
   * [Ch. 10.8 - Wordnik API](https://www.youtube.com/watch?v=YsgdUaOrFnQ)
+  * [Videos 17.1 - 17.11: Working w/ Sound in p5.js](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aFcVjlDAkkGIixw70s7jpW)
 
 ###### Student Work:
 Katie - [reading](http://docudreams.blog/2019/04/11/week-11-reading/) + [interactive](https://editor.p5js.org/kadoyle23/sketches/h5ysJ57q-)
