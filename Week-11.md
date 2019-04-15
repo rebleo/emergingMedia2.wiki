@@ -17,7 +17,6 @@
   * [Ch. 5.1 Functions](https://www.youtube.com/watch?v=wRHAitGzBrg&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
   * [Ch. 5.2 Function Parameters + Arguments](https://www.youtube.com/watch?v=zkc417YapfE&list=PLRqwX-V7Uu6Zy51Q)
   * [Ch. 5.3 Function + Return](https://www.youtube.com/watch?v=qRnUBiTJ66Y&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
-x9tMWIv9cueOFTFA)
   * [Ch. 6.1 - Object Oriented Programming w/ ES6](https://www.youtube.com/watch?v=xG2Vbnv0wvg)
   * [Ch. 6.2 - Class w/ ES6](https://www.youtube.com/watch?v=T-HGdc8L-7w)
   * [Ch. 6.3 - Constructor Arguments](https://www.youtube.com/watch?v=rHiSsgFRgx4)
