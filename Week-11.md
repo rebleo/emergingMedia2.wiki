@@ -14,6 +14,7 @@
 * Coding Rainbow:
   * [Ch. 5.1 Functions](https://www.youtube.com/watch?v=wRHAitGzBrg&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
   * [Ch. 5.2 Function Parameters + Arguments](https://www.youtube.com/watch?v=zkc417YapfE&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
+  * [Ch. 5.3 Function + Return](https://www.youtube.com/watch?v=qRnUBiTJ66Y&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
 ###### Assignment:
   * 
 
