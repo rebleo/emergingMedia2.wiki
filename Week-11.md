@@ -1,6 +1,5 @@
 ##### Monday April 15
-* Discuss Reading
-* Look at HW
+* Discuss Reading + HW
 * Art + Interaction
 * Intro to Data 
 * Programming w/ p5.js functions: [random()](https://p5js.org/reference/#/p5/random), [loadImage()](https://p5js.org/reference/#/p5/loadImage), [loadJSON](https://p5js.org/reference/#/p5/loadJSON)
