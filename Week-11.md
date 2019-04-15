@@ -21,7 +21,8 @@ x9tMWIv9cueOFTFA)
   * [Ch. 6.1 - Object Oriented Programming w/ ES6](https://www.youtube.com/watch?v=xG2Vbnv0wvg)
   * [Ch. 6.2 - Class w/ ES6](https://www.youtube.com/watch?v=T-HGdc8L-7w)
   * [Ch. 6.3 - Constructor Arguments](https://www.youtube.com/watch?v=rHiSsgFRgx4)
-  * [Chapter 10 - working w/ JSON](https://www.youtube.com/watch?v=_NFkzw6oFtQ)
+  * [Ch. 10.2 - working w/ JSON](https://www.youtube.com/watch?v=_NFkzw6oFtQ)
+  * [Ch. 10.8 - Wordnik API](https://www.youtube.com/watch?v=YsgdUaOrFnQ)
 
 ###### Student Work:
 Katie - [reading](http://docudreams.blog/2019/04/11/week-11-reading/) + [interactive](https://editor.p5js.org/kadoyle23/sketches/h5ysJ57q-)
