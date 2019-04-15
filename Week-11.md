@@ -64,4 +64,4 @@ Eddy - [Interactive](https://editor.p5js.org/lilylake1/full/IjxUuCDwd) and [blog
 
 Johnsy - [interactive js](http://ima.hunter.cuny.edu/~sarahj/em2/week10/cloud.html)
 
-Sara - [interactive] (https://editor.p5js.org/scarcon/sketches/OFMIhC8xg)
+Sara - [interactive](https://editor.p5js.org/scarcon/full/xWvM8ffLX)
