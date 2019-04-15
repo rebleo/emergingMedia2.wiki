@@ -2,7 +2,7 @@
 * Discuss  HW
 * Art + Interaction
 * Intro to Data + JSON
-* JavaScript Libraries
+* JavaScript Libraries - JQuery
 * Programming w/ p5.js functions: [random()](https://p5js.org/reference/#/p5/random), [loadImage()](https://p5js.org/reference/#/p5/loadImage), [loadJSON](https://p5js.org/reference/#/p5/loadJSON)
 * Intro to Final Project
 * Code Studio
