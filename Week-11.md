@@ -1,8 +1,8 @@
 ##### Monday April 15
 * Discuss  HW
 * Art + Interaction
+* Other JS libraries: JQuery, + why the [canvas](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API) in p5.js
 * Intro to Data + JSON
-* JavaScript Libraries - JQuery
 * Programming w/ p5.js functions: [random()](https://p5js.org/reference/#/p5/random), [loadImage()](https://p5js.org/reference/#/p5/loadImage), [loadJSON](https://p5js.org/reference/#/p5/loadJSON)
 * Intro to Final Project
 * Code Studio
