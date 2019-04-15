@@ -1,7 +1,6 @@
 ##### Monday April 15
 * Art + Interaction
 * Other JavaScript Libraries
-* Get User Media
 * Intro to Final Project
 
 ***
@@ -12,7 +11,9 @@
   * [D3.js](https://d3js.org/) - for making data viz
   * [Bootstrap](https://getbootstrap.com/) - uses HTML, CSS + JS to make building websites easier
   * [jquery](https://jquery.com/) - JS library that makes writing JS easier
-  * 
+* Coding Rainbow:
+  * [Ch. 5.1 Functions](https://www.youtube.com/watch?v=wRHAitGzBrg&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
+  * [Ch. 5.2 Function Parameters + Arguments](https://www.youtube.com/watch?v=zkc417YapfE&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
 ###### Assignment:
   * 
 
