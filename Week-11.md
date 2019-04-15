@@ -17,7 +17,7 @@
   * [Ch. 5.3 Function + Return](https://www.youtube.com/watch?v=qRnUBiTJ66Y&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
 x9tMWIv9cueOFTFA)
   * [Ch. 6 - Object Oriented Programming w/ ES6](https://www.youtube.com/watch?v=xG2Vbnv0wvg)
-
+  * [Ch. 6.1 - Class w/ ES6](https://www.youtube.com/watch?v=T-HGdc8L-7w)
 
 ###### Student Work:
 Katie - [reading](http://docudreams.blog/2019/04/11/week-11-reading/) + [interactive](https://editor.p5js.org/kadoyle23/sketches/h5ysJ57q-)
