@@ -11,3 +11,5 @@
 ###### Student Work:
 
 Alina [link to Final downloadable info](https://media196.com/2019/04/24/link-to-my-em2-final-outline/)
+
+Amanda [final project presentation, sitemap and wireframe](https://www.amandacmadden.com/amandas-blog/2019/4/26/final-project-proposal)
