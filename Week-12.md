@@ -14,4 +14,5 @@ Alina [link to Final downloadable info](https://media196.com/2019/04/24/link-to-
 
 Amanda [final project presentation, sitemap and wireframe](https://www.amandacmadden.com/amandas-blog/2019/4/26/final-project-proposal)
 
-G-man [Final Project Proposal on my Blog](https://gmanlive.wordpress.com/2019/04/26/em2-final-project-proposal/) + [download pdf file from dropbox](https://www.dropbox.com/s/epztv1dphxq479t/EM2%20proposal%20IMA%20Spring%202019.pdf?dl=0)
+G-man [Final Project Proposal on my Blog](https://gmanlive.wordpress.com/2019/04/26/em2-final-project-proposal/) + [download pdf file from dropbox](https://www.dropbox.com/s/epztv1dphxq479t/EM2%20proposal%20IMA%20Spring%202019.pdf?dl=0) + [link to download powerpoint presentation](https://www.dropbox.com/s/n8dmc9wqs7u6zhr/EM2%20proposal%20IMA%20Spring%202019.pptx?dl=0)
+
