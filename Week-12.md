@@ -1,6 +1,7 @@
 ##### Monday April 29
 * Final Project Presentations
 * Intro to Bootstrap
+* Bootstrap hack session
 
 ###### Resources:
 * Bootstrap
