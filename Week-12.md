@@ -7,7 +7,8 @@
   * [Getting Started](https://getbootstrap.com/docs/4.3/getting-started/introduction/)
   * [Layouts Documentation](https://getbootstrap.com/docs/4.3/layout/overview/)
   * [Examples](https://getbootstrap.com/docs/4.3/examples/)
-  * [Nav Bars](https://getbootstrap.com/docs/4.3/components/navbar/#nav
+  * [HTML elements](https://getbootstrap.com/docs/4.3/content/reboot/)
+  * [Nav Bars](https://getbootstrap.com/docs/4.3/components/navbar/#nav)
 * CSS
   * [About box-sizing](https://css-tricks.com/box-sizing/)
 
