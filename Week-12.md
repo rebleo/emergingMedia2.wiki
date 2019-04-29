@@ -1,5 +1,6 @@
 ##### Monday April 29
 * Final Project Presentations
+* What is a [Raspberry Pi](https://www.raspberrypi.org/)
 * Intro to Bootstrap
 * bootstrap portfolio hack-it-out
 
