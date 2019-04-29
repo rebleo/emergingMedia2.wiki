@@ -36,3 +36,5 @@ Eddy [final project](https://emergingmedia2lilylake.wordpress.com/2019/04/29/web
 Scarlett [final project](https://drive.google.com/drive/my-drive)
 
 Johnsy [final proposal](https://sejohnsy.blog/2019/04/29/em2-final-proposal/)
+
+Katie [final proposal](https://www.dropbox.com/s/isc574y1it0ham2/Presentation1.pdf?dl=0)
