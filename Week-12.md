@@ -3,10 +3,6 @@
 * Intro to Bootstrap
 
 ***
-##### Resources:
-###### Assignment:
- 
-
 ###### Student Work:
 
 Alina [link to Final downloadable info](https://media196.com/2019/04/24/link-to-my-em2-final-outline/)
