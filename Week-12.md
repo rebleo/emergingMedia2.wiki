@@ -20,6 +20,7 @@
 ###### HW:
 * Using bootstrap - "finish" a quick portfolio site for yourself. Post to F+M.
 * More importantly: Work on yr final + be ready to work on it in class next week.
+***
 ###### Student Work:
 
 Alina [link to Final downloadable info](https://media196.com/2019/04/24/link-to-my-em2-final-outline/)
