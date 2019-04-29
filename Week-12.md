@@ -32,3 +32,5 @@ Sara [Final Project Proposal](http://www.carterconley.com/blog/2019/4/28/final-p
 Dongni [Final Project](https://dongniyang.home.blog/2019/04/29/em2-final-project-bags-in-the-tree/)
 
 Eddy [final project](https://emergingmedia2lilylake.wordpress.com/2019/04/29/website/)
+
+Scarlett [final project](https://drive.google.com/drive/my-drive)
