@@ -9,6 +9,7 @@
   * [Examples](https://getbootstrap.com/docs/4.3/examples/)
   * [HTML elements](https://getbootstrap.com/docs/4.3/content/reboot/)
   * [Nav Bars](https://getbootstrap.com/docs/4.3/components/navbar/#nav)
+  * [Carousals](https://getbootstrap.com/docs/4.3/components/carousel/)
 * CSS
   * [About box-sizing](https://css-tricks.com/box-sizing/)
 
