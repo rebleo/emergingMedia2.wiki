@@ -2,6 +2,12 @@
 * Final Project Presentations
 * Intro to Bootstrap
 
+###### Resources:
+* Bootstrap
+  * [Getting Started](https://getbootstrap.com/docs/4.3/getting-started/introduction/)
+  * [Layouts Documentation](https://getbootstrap.com/docs/4.3/layout/overview/)
+  * [Examples](https://getbootstrap.com/docs/4.3/examples/)
+
 ***
 ###### Student Work:
 
