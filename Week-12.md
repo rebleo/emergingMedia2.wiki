@@ -21,3 +21,5 @@ Amanda [final project presentation, sitemap and wireframe](https://www.amandacma
 G-man [Final Project Proposal on my Blog](https://gmanlive.wordpress.com/2019/04/26/em2-final-project-proposal/) + [download pdf file from dropbox](https://www.dropbox.com/s/epztv1dphxq479t/EM2%20proposal%20IMA%20Spring%202019.pdf?dl=0) + [link to download powerpoint presentation](https://www.dropbox.com/s/n8dmc9wqs7u6zhr/EM2%20proposal%20IMA%20Spring%202019.pptx?dl=0)
 
 Jordan [Final Project Proposal](https://ihavetotellyouthis.wordpress.com/2019/04/28/final-project-proposal-display-settings/)
+
+Sara [Final Project Proposal](http://www.carterconley.com/blog/2019/4/28/final-proposal)
