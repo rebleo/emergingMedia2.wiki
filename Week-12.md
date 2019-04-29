@@ -29,4 +29,4 @@ Jordan [Final Project Proposal](https://ihavetotellyouthis.wordpress.com/2019/04
 
 Sara [Final Project Proposal](http://www.carterconley.com/blog/2019/4/28/final-proposal)
 
-Dongni [Final Project] (https://dongniyang.home.blog/2019/04/29/em2-final-project-bags-in-the-tree/)
+Dongni [Final Project](https://dongniyang.home.blog/2019/04/29/em2-final-project-bags-in-the-tree/)
