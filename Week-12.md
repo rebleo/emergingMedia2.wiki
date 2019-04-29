@@ -1,7 +1,7 @@
 ##### Monday April 29
 * Final Project Presentations
 * Intro to Bootstrap
-* bootstrap hack-it-out!
+* bootstrap portfolio hack-it-out
 
 ###### Resources:
 * Bootstrap
