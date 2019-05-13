@@ -37,7 +37,7 @@ Dongni [Final Project](https://dongniyang.home.blog/2019/04/29/em2-final-project
 
 Eddy [final project](https://emergingmedia2lilylake.wordpress.com/2019/04/29/website/)
 
-Scarlett [final project](https://drive.google.com/drive/my-drive)
+Scarlett [final project](https://wordpress.com/posts/scarlettlingwood.home.blog)
 
 Johnsy [final proposal](https://sejohnsy.blog/2019/04/29/em2-final-proposal/)
 
