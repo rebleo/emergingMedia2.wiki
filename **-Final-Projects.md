@@ -7,6 +7,6 @@
 * Eddy
 * Scarlett
 * Jordan 
-* Amanda
+* Amanda - final project: [dreamspace](http://ima.hunter.cuny.edu/~maddena/em2/final/index.html)
 * Alina
 * Dongni
