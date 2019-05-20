@@ -1,5 +1,5 @@
 * Rebecca [Final Project Site]() + [Documentation Blog Post]()
-* Gigi [final project](https://ima.hunter.cuny.edu/~ahnj/p5/em2final/index.html)
+* Gigi [final interactive pixels](https://ima.hunter.cuny.edu/~ahnj/p5/em2final/index.html)
 * Sara
 * G [Blog post linking final project](https://gmanlive.wordpress.com/2019/05/17/final-project) + [final project home page](http://ima.hunter.cuny.edu/~dolang/wk15_Final_Project/)
 * Katie[ The ? Network](http://ima.hunter.cuny.edu/~katied/em2/finalprojectdirectory/finalprojecthome.html)
