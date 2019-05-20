@@ -1,6 +1,6 @@
 * Rebecca [Final Project Site]() + [Documentation Blog Post]()
 * Gigi [final interactive pixels](https://ima.hunter.cuny.edu/~ahnj/p5/em2final/index.html)
-* Sara
+* Sara [Final Salt](http://ima.hunter.cuny.edu/~conleys/salt/salt.html)
 * G [Blog post linking final project](https://gmanlive.wordpress.com/2019/05/17/final-project) + [final project home page](http://ima.hunter.cuny.edu/~dolang/wk15_Final_Project/)
 * Katie[ The ? Network](http://ima.hunter.cuny.edu/~katied/em2/finalprojectdirectory/finalprojecthome.html)
 * Johnsy [never paint with orange](http://ima.hunter.cuny.edu/~sarahj/em2/npwo/npwotitle.html)
