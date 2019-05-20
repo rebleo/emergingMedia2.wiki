@@ -2,7 +2,7 @@
 * Gigi
 * Sara
 * G [Blog post linking final project](https://gmanlive.wordpress.com/2019/05/17/final-project) + [final project home page](http://ima.hunter.cuny.edu/~dolang/wk15_Final_Project/)
-* Katie[? Network](http://ima.hunter.cuny.edu/~katied/em2/finalprojectdirectory/finalprojecthome.html)
+* Katie[ The ? Network](http://ima.hunter.cuny.edu/~katied/em2/finalprojectdirectory/finalprojecthome.html)
 * Johnsy [never paint with orange](http://ima.hunter.cuny.edu/~sarahj/em2/npwo/npwotitle.html)
 * Eddy
 * Scarlett
