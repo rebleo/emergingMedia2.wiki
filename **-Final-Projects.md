@@ -9,4 +9,4 @@
 * Jordan 
 * Amanda - final project: [dreamspace](http://ima.hunter.cuny.edu/~maddena/em2/final/index.html)
 * Alina [final](http://ima.hunter.cuny.edu/~mogollona/EM2/Final/EM2Final/index.html)
-* Dongni
+* Dongni-[final](http://ima.hunter.cuny.edu/~yangd/Bags/bags.html)
