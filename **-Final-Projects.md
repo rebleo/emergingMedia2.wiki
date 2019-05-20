@@ -5,7 +5,7 @@
 * Katie[ The ? Network](http://ima.hunter.cuny.edu/~katied/em2/finalprojectdirectory/finalprojecthome.html)
 * Johnsy [never paint with orange](http://ima.hunter.cuny.edu/~sarahj/em2/npwo/npwotitle.html)
 * Eddy [website - lilylake.online](http://lilylake.online)
-* Scarlett
+* Scarlett [website](https://fm.hunter.cuny.edu/~lingwoods/FinalProject/finalhomepage.html)
 * Jordan- [Display Settings](http://ima.hunter.cuny.edu/~lordj/final/home.html)
 * Amanda - final project: [dreamspace](http://ima.hunter.cuny.edu/~maddena/em2/final/index.html)
 * Alina [final](http://ima.hunter.cuny.edu/~mogollona/EM2/Final/EM2Final/index.html)
