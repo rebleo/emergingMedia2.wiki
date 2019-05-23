@@ -6,7 +6,7 @@
 * Johnsy [never paint with orange](http://ima.hunter.cuny.edu/~sarahj/em2/npwo/npwotitle.html)
 * Eddy [website - lilylake.online](http://lilylake.online)
 * Scarlett [website](https://fm.hunter.cuny.edu/~lingwoods/FinalProject/finalhomepage.html)
-* Jordan- [Display Settings](http://ima.hunter.cuny.edu/~lordj/final/home.html)
+* Jordan- [Display Settings](http://ima.hunter.cuny.edu/~lordj/final/home.html) + [Final blog](https://ihavetotellyouthis.wordpress.com/2019/05/23/display-settings-final-reflections/)
 * Amanda - final project: [dreamspace](http://ima.hunter.cuny.edu/~maddena/em2/final/index.html) + [final blog post](https://www.amandacmadden.com/amandas-blog/2019/5/19/big2jynxem3zqron3u6u3kflxveswm)
 * Alina [final](http://ima.hunter.cuny.edu/~mogollona/EM2/Final/EM2Final/index.html)
 * Dongni-final [bags](http://ima.hunter.cuny.edu/~yangd/Bags/bags.html)
