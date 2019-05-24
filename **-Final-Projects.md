@@ -4,7 +4,7 @@
 * G [Final Project home page](http://ima.hunter.cuny.edu/~dolang/wk15_Final_Project/) + [Final Project Review Blog Post](https://gmanlive.wordpress.com/2019/05/24/final-project-review/)
 * Katie[ The ? Network](http://ima.hunter.cuny.edu/~katied/em2/finalprojectdirectory/finalprojecthome.html)
 * Johnsy [never paint with orange](http://ima.hunter.cuny.edu/~sarahj/em2/npwo/npwotitle.html)
-* Eddy [website - lilylake.online](http://lilylake.online)
+* Eddy [website - lilylake.online](http://lilylake.online) [blog post](https://emergingmedia2lilylake.wordpress.com/2019/05/24/working-on-my-website/)
 * Scarlett [website](https://fm.hunter.cuny.edu/~lingwoods/FinalProject/finalhomepage.html)
 * Jordan- [Display Settings](http://ima.hunter.cuny.edu/~lordj/final/home.html) + [Final blog](https://ihavetotellyouthis.wordpress.com/2019/05/23/display-settings-final-reflections/)
 * Amanda - final project: [dreamspace](http://ima.hunter.cuny.edu/~maddena/em2/final/index.html) + [final blog post](https://www.amandacmadden.com/amandas-blog/2019/5/19/big2jynxem3zqron3u6u3kflxveswm)
