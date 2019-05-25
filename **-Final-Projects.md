@@ -3,7 +3,7 @@
 * Sara [Final Salt](http://ima.hunter.cuny.edu/~conleys/salt/salt.html)
 * G [Final Project home page](http://ima.hunter.cuny.edu/~dolang/wk15_Final_Project/) + [Final Project Review Blog Post](https://gmanlive.wordpress.com/2019/05/24/final-project-review/)
 * Katie[ The ? Network](http://ima.hunter.cuny.edu/~katied/em2/finalprojectdirectory/finalprojecthome.html)
-* Johnsy [never paint with orange](http://ima.hunter.cuny.edu/~sarahj/em2/npwo/npwotitle.html)
+* Johnsy [never paint with orange](http://ima.hunter.cuny.edu/~sarahj/em2/npwo/npwotitle.html) + [blog](https://sejohnsy.blog/2019/05/25/final-blog-post/)
 * Eddy [website - lilylake.online](http://lilylake.online)  & [blog post](https://emergingmedia2lilylake.wordpress.com/2019/05/24/working-on-my-website/)
 * Scarlett [website](https://fm.hunter.cuny.edu/~lingwoods/FinalProject/finalhomepage.html) and [final blog](https://wordpress.com/block-editor/post/scarlettlingwood.home.blog/60)
 * Jordan- [Display Settings](http://ima.hunter.cuny.edu/~lordj/final/home.html) + [Final blog](https://ihavetotellyouthis.wordpress.com/2019/05/23/display-settings-final-reflections/)
