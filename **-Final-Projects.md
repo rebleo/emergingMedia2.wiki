@@ -4,7 +4,7 @@
 * Katie[ The ? Network](http://ima.hunter.cuny.edu/~katied/em2/finalprojectdirectory/finalprojecthome.html) + [blog post](https://docudreams.blog/2019/05/25/final-project-blog-post/)
 * Johnsy [never paint with orange](http://ima.hunter.cuny.edu/~sarahj/em2/npwo/npwotitle.html) + [blog](https://sejohnsy.blog/2019/05/25/final-blog-post/)
 * Eddy [website - lilylake.online](http://lilylake.online)  & [blog post](https://emergingmedia2lilylake.wordpress.com/2019/05/24/working-on-my-website/)
-* Scarlett [website](https://fm.hunter.cuny.edu/~lingwoods/FinalProject/finalhomepage.html) and [final blog](https://wordpress.com/block-editor/post/scarlettlingwood.home.blog/60)
+* Scarlett [website](https://fm.hunter.cuny.edu/~lingwoods/FinalProject/finalhomepage.html) and [final blog](https://scarlettlingwood.home.blog/2019/05/24/write-up-on-my-final-project/)
 * Jordan- [Display Settings](http://ima.hunter.cuny.edu/~lordj/final/home.html) + [Final blog](https://ihavetotellyouthis.wordpress.com/2019/05/23/display-settings-final-reflections/)
 * Amanda - final project: [dreamspace](http://ima.hunter.cuny.edu/~maddena/em2/final/index.html) + [final blog post](https://www.amandacmadden.com/amandas-blog/2019/5/19/big2jynxem3zqron3u6u3kflxveswm)
 * Alina [final project linke](http://ima.hunter.cuny.edu/~mogollona/EM2/Final/EM2Final/index.html)and [blog](https://media196.com/2019/05/23/working-with-a-frame/)
