@@ -1,4 +1,3 @@
-* Rebecca [Final Project Site]() + [Documentation Blog Post]()
 * Gigi [final interactive pixels](https://ima.hunter.cuny.edu/~ahnj/p5/em2final/index.html)
 * Sara [Final Salt](http://ima.hunter.cuny.edu/~conleys/salt/salt.html)
 * G [Final Project home page](http://ima.hunter.cuny.edu/~dolang/wk15_Final_Project/) + [Final Project Review Blog Post](https://gmanlive.wordpress.com/2019/05/24/final-project-review/)
