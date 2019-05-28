@@ -36,7 +36,7 @@
 
 ###### Student Work:
 * [Rebecca](http://www.google.com)
-* [Scarlett]()
+* Scarlett
 * [Katie](https://docudreams.blog/2019/02/01/week-1-assignment/)
 * [Jordan](https://ihavetotellyouthis.wordpress.com/2019/02/02/contemplation-and-mystery-the-allure-of-whats-inside-the-frame-em2-week-1/)
 * [Alina](https://media196.com)
